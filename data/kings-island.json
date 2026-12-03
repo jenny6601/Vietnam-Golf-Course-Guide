@@ -1,0 +1,232 @@
+{
+  "id": "kings-island",
+  "shortName": "Kings Island",
+  "name": "Kings Island Golf Resort — Lakeside Course",
+  "location": "Đồng Mô, Hà Nội, Việt Nam",
+  "officialUrl": "https://kingsislandgolf.vn/2/250/Lakeside-Course",
+  "teeNames": [
+    "Gold",
+    "Blue",
+    "White",
+    "Red"
+  ],
+  "parTotal": 72,
+  "holes": [
+    {
+      "number": 1,
+      "par": 4,
+      "yardages": [
+        308,
+        294,
+        264,
+        245
+      ],
+      "description": "短左狗腿，需越過水面。完美開球可接近果嶺，但左側樹木與右側水障礙風險高；果嶺左側有發球台看不到的大沙坑。",
+      "image": null
+    },
+    {
+      "number": 2,
+      "par": 5,
+      "yardages": [
+        512,
+        500,
+        445,
+        385
+      ],
+      "description": "上坡越過丘陵的 Par 5。左側球道沙坑迫使多數球員往右；長打者可越過沙坑爭取兩桿上果嶺，攻果嶺時留意左沙坑與右樹。",
+      "image": null
+    },
+    {
+      "number": 3,
+      "par": 3,
+      "yardages": [
+        157,
+        130,
+        108,
+        80
+      ],
+      "description": "湖景環繞的 Par 3。短或偏右容易下水；雙層果嶺前、右側及後方都有沙坑。",
+      "image": null
+    },
+    {
+      "number": 4,
+      "par": 4,
+      "yardages": [
+        383,
+        359,
+        345,
+        264
+      ],
+      "description": "短但狹窄的 Par 4。右側整段水障礙、左側樹木；左側有安全區，但第二桿可能受樹影響。",
+      "image": null
+    },
+    {
+      "number": 5,
+      "par": 4,
+      "yardages": [
+        355,
+        355,
+        309,
+        262
+      ],
+      "description": "右狗腿，右側沿線有水。開球可評估越水縮短距離；落點理想可用短鐵攻果嶺。",
+      "image": null
+    },
+    {
+      "number": 6,
+      "par": 4,
+      "yardages": [
+        320,
+        300,
+        250,
+        195
+      ],
+      "description": "短上坡 Par 4。建議考慮不用 Driver，停在球道兩側大型沙坑之前；長直球可接近果嶺。",
+      "image": null
+    },
+    {
+      "number": 7,
+      "par": 5,
+      "yardages": [
+        558,
+        550,
+        520,
+        483
+      ],
+      "description": "左狗腿 Par 5，開球方向精準度重要。球道兩側有側面水障礙，落球區沙坑多；雖可兩桿上果嶺，但果嶺周圍沙坑防守嚴密。",
+      "image": null
+    },
+    {
+      "number": 8,
+      "par": 3,
+      "yardages": [
+        200,
+        186,
+        169,
+        117
+      ],
+      "description": "越水 Par 3，果嶺前、左側及後方有沙坑。",
+      "image": null
+    },
+    {
+      "number": 9,
+      "par": 4,
+      "yardages": [
+        415,
+        400,
+        364,
+        318
+      ],
+      "description": "前九洞收尾的高難度 Par 4。左側樹林有側面水障礙，右側長沙坑外側也有水；第二桿需完整越過水障礙上果嶺。",
+      "image": null
+    },
+    {
+      "number": 10,
+      "par": 5,
+      "yardages": [
+        535,
+        504,
+        472,
+        411
+      ],
+      "description": "短 Par 5，發球落球區寬。略右狗腿，右側開球線有利兩桿攻果嶺；果嶺抬高，前方及左側有深沙坑。",
+      "image": null
+    },
+    {
+      "number": 11,
+      "par": 4,
+      "yardages": [
+        398,
+        370,
+        336,
+        289
+      ],
+      "description": "中距離 Par 4，左側全線臨水。果嶺略高且很小，需精準控制距離；球車道右側約 280 碼處另有隱藏水障礙。",
+      "image": null
+    },
+    {
+      "number": 12,
+      "par": 3,
+      "yardages": [
+        213,
+        196,
+        180,
+        164
+      ],
+      "description": "長下坡 Par 3，實際可能比標示距離短；果嶺左右兩側有沙坑。",
+      "image": null
+    },
+    {
+      "number": 13,
+      "par": 5,
+      "yardages": [
+        511,
+        511,
+        467,
+        387
+      ],
+      "description": "上坡左狗腿 Par 5。開球避開左側池塘，也不要過度保守打進右側樹林；第二桿沿左側球道可避開右沙坑。",
+      "image": null
+    },
+    {
+      "number": 14,
+      "par": 3,
+      "yardages": [
+        172,
+        172,
+        153,
+        141
+      ],
+      "description": "下坡 Par 3，果嶺兩側有沙坑並由左向右傾斜；右曲球可能滾入右側沙坑。",
+      "image": null
+    },
+    {
+      "number": 15,
+      "par": 4,
+      "yardages": [
+        371,
+        355,
+        338,
+        305
+      ],
+      "description": "左狗腿 Par 4，左側全線水障礙。開球需落在水障礙與右側沙坑之間；果嶺由後向前傾斜，後方有大型沙坑。",
+      "image": null
+    },
+    {
+      "number": 16,
+      "par": 3,
+      "yardages": [
+        223,
+        206,
+        165,
+        115
+      ],
+      "description": "招牌島型果嶺 Par 3。後方梯台約 226 碼，果嶺前方與右側有大型沙坑，偏差球會落水。",
+      "image": null
+    },
+    {
+      "number": 17,
+      "par": 5,
+      "yardages": [
+        495,
+        470,
+        445,
+        405
+      ],
+      "description": "短 Par 5。開球需準確；長打者使用 Driver 可能打到隱藏湖泊。第二桿下坡越過池塘及大型球道沙坑。",
+      "image": null
+    },
+    {
+      "number": 18,
+      "par": 4,
+      "yardages": [
+        385,
+        362,
+        321,
+        283
+      ],
+      "description": "湖景收尾右狗腿 Par 4。左側全線障礙，右側球道沙坑會攔截許多開球；果嶺前有土堤及左側沙坑。",
+      "image": null
+    }
+  ]
+}
