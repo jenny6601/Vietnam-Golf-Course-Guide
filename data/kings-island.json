@@ -22,7 +22,7 @@
         245
       ],
       "description": "短左狗腿，需越過水面。完美開球可接近果嶺，但左側樹木與右側水障礙風險高；果嶺左側有發球台看不到的大沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-01.webp"
     },
     {
       "number": 2,
@@ -34,7 +34,7 @@
         385
       ],
       "description": "上坡越過丘陵的 Par 5。左側球道沙坑迫使多數球員往右；長打者可越過沙坑爭取兩桿上果嶺，攻果嶺時留意左沙坑與右樹。",
-      "image": null
+      "image": "./images/kings-island/hole-02.webp"
     },
     {
       "number": 3,
@@ -46,7 +46,7 @@
         80
       ],
       "description": "湖景環繞的 Par 3。短或偏右容易下水；雙層果嶺前、右側及後方都有沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-03.webp"
     },
     {
       "number": 4,
@@ -58,7 +58,7 @@
         264
       ],
       "description": "短但狹窄的 Par 4。右側整段水障礙、左側樹木；左側有安全區，但第二桿可能受樹影響。",
-      "image": null
+      "image": "./images/kings-island/hole-04.webp"
     },
     {
       "number": 5,
@@ -70,7 +70,7 @@
         262
       ],
       "description": "右狗腿，右側沿線有水。開球可評估越水縮短距離；落點理想可用短鐵攻果嶺。",
-      "image": null
+      "image": "./images/kings-island/hole-05.webp"
     },
     {
       "number": 6,
@@ -82,7 +82,7 @@
         195
       ],
       "description": "短上坡 Par 4。建議考慮不用 Driver，停在球道兩側大型沙坑之前；長直球可接近果嶺。",
-      "image": null
+      "image": "./images/kings-island/hole-06.webp"
     },
     {
       "number": 7,
@@ -94,7 +94,7 @@
         483
       ],
       "description": "左狗腿 Par 5，開球方向精準度重要。球道兩側有側面水障礙，落球區沙坑多；雖可兩桿上果嶺，但果嶺周圍沙坑防守嚴密。",
-      "image": null
+      "image": "./images/kings-island/hole-07.webp"
     },
     {
       "number": 8,
@@ -106,7 +106,7 @@
         117
       ],
       "description": "越水 Par 3，果嶺前、左側及後方有沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-08.webp"
     },
     {
       "number": 9,
@@ -118,7 +118,7 @@
         318
       ],
       "description": "前九洞收尾的高難度 Par 4。左側樹林有側面水障礙，右側長沙坑外側也有水；第二桿需完整越過水障礙上果嶺。",
-      "image": null
+      "image": "./images/kings-island/hole-09.webp"
     },
     {
       "number": 10,
@@ -130,7 +130,7 @@
         411
       ],
       "description": "短 Par 5，發球落球區寬。略右狗腿，右側開球線有利兩桿攻果嶺；果嶺抬高，前方及左側有深沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-10.webp"
     },
     {
       "number": 11,
@@ -142,7 +142,7 @@
         289
       ],
       "description": "中距離 Par 4，左側全線臨水。果嶺略高且很小，需精準控制距離；球車道右側約 280 碼處另有隱藏水障礙。",
-      "image": null
+      "image": "./images/kings-island/hole-11.webp"
     },
     {
       "number": 12,
@@ -154,7 +154,7 @@
         164
       ],
       "description": "長下坡 Par 3，實際可能比標示距離短；果嶺左右兩側有沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-12.webp"
     },
     {
       "number": 13,
@@ -166,7 +166,7 @@
         387
       ],
       "description": "上坡左狗腿 Par 5。開球避開左側池塘，也不要過度保守打進右側樹林；第二桿沿左側球道可避開右沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-13.webp"
     },
     {
       "number": 14,
@@ -178,7 +178,7 @@
         141
       ],
       "description": "下坡 Par 3，果嶺兩側有沙坑並由左向右傾斜；右曲球可能滾入右側沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-14.webp"
     },
     {
       "number": 15,
@@ -190,7 +190,7 @@
         305
       ],
       "description": "左狗腿 Par 4，左側全線水障礙。開球需落在水障礙與右側沙坑之間；果嶺由後向前傾斜，後方有大型沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-15.webp"
     },
     {
       "number": 16,
@@ -202,7 +202,7 @@
         115
       ],
       "description": "招牌島型果嶺 Par 3。後方梯台約 226 碼，果嶺前方與右側有大型沙坑，偏差球會落水。",
-      "image": null
+      "image": "./images/kings-island/hole-16.webp"
     },
     {
       "number": 17,
@@ -214,7 +214,7 @@
         405
       ],
       "description": "短 Par 5。開球需準確；長打者使用 Driver 可能打到隱藏湖泊。第二桿下坡越過池塘及大型球道沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-17.webp"
     },
     {
       "number": 18,
@@ -226,7 +226,7 @@
         283
       ],
       "description": "湖景收尾右狗腿 Par 4。左側全線障礙，右側球道沙坑會攔截許多開球；果嶺前有土堤及左側沙坑。",
-      "image": null
+      "image": "./images/kings-island/hole-18.webp"
     }
   ]
 }
