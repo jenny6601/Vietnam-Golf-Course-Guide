@@ -17,10 +17,11 @@ Mobile-first PWA for three Hanoi-area golf courses:
 - Local round scoring: strokes, putts, OUT / IN / TOTAL
 - Local IndexedDB round storage and hole notes
 - PWA service-worker caching
-- Kings Island Lakeside JSON points to 18 expected map assets in `images/kings-island/`
+- Kings Island Lakeside JSON points to 18 JPG map assets: `images/kings-island/hole-01.jpg` through `hole-18.jpg`.
+- The 18 source JPGs have been normalized to these filenames and packaged as `kings-island-jpg-assets.zip`; binary files still need to be added to the GitHub repository because the available GitHub file-writing action only accepts UTF-8 text.
 
 ## Pending before user acceptance
-- Upload the 18 supplied Kings Island WebP images to `images/kings-island/hole-01.webp` through `hole-18.webp`.
+- Upload the 18 supplied Kings Island JPG images to `images/kings-island/hole-01.jpg` through `hole-18.jpg`.
 - Calibrate Red Tee and White Tee pin coordinates individually on each hole image before drawing the markers.
 - Complete full scorecard history / round selector and export.
 - Verify all 54-hole data, tee labels, Par, yardages, special rules and image rights.
