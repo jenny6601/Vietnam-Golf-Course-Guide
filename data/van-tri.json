@@ -5,7 +5,7 @@
   "location": "Đông Anh, Hà Nội, Việt Nam",
   "officialUrl": "https://vantrigolf.com.vn/golf/",
   "teeNames": [
-    "Tiger",
+    "Yellow",
     "Blue",
     "White",
     "Red"
@@ -17,126 +17,216 @@
       "par": 4,
       "description": "右狗腿洞。開球瞄準球道沙坑右側，避開右側高樹；果嶺中央隆起，第二桿注意選桿。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        396,
+        361,
+        322,
+        287
+      ]
     },
     {
       "number": 2,
       "par": 4,
       "description": "短 Par 4。瞄準右側沙坑左緣；左側有障礙區，保守選擇左側球道可避開果嶺前沙坑。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        387,
+        349,
+        319,
+        276
+      ]
     },
     {
       "number": 3,
       "par": 4,
       "description": "距離與方向都重要。開球瞄準左側沙坑右緣；第二桿距離控制關鍵，太短會回滾，太長有障礙與沙坑。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        428,
+        393,
+        358,
+        321
+      ]
     },
     {
       "number": 4,
       "par": 3,
       "description": "Par 3。需越過障礙區，果嶺左前方有深沙坑；果嶺起伏大，優先瞄準果嶺中央。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        204,
+        174,
+        142,
+        109
+      ]
     },
     {
       "number": 5,
       "par": 4,
       "description": "右側球道排列四個沙坑。果嶺由左向右，右側比左側寬容；以安全落點為先。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        443,
+        413,
+        378,
+        327
+      ]
     },
     {
       "number": 6,
       "par": 5,
       "description": "寬闊 Par 5。開球通過兩個沙坑之間可建立良好 lay-up；第三桿需注意三個沙坑，果嶺狹窄且略高。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        577,
+        546,
+        505,
+        471
+      ]
     },
     {
       "number": 7,
       "par": 3,
       "description": "微下坡 Par 3。果嶺由左向右；右側果嶺邊與障礙區之間有空間，可評估安全側。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        189,
+        167,
+        147,
+        135
+      ]
     },
     {
       "number": 8,
       "par": 4,
       "description": "短 Par 4，開球需越過近端障礙。先確認越障距離；果嶺前方深沙坑、左側障礙、右側陡坡，且為球場難度指標第 1 洞。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        384,
+        359,
+        324,
+        279
+      ]
     },
     {
       "number": 9,
       "par": 5,
       "description": "Par 5。避免左側球道沙坑，開球可建立第三桿視線；果嶺前坡度陡，注意第三個沙坑。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        573,
+        543,
+        509,
+        470
+      ]
     },
     {
       "number": 10,
       "par": 4,
       "description": "中短 Par 4。開球瞄準沙坑左側；果嶺前段右往左、後段左往右，第二桿需留意果嶺坡向。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        401,
+        369,
+        327,
+        286
+      ]
     },
     {
       "number": 11,
       "par": 5,
       "description": "右狗腿 Par 5。切勿為抄近路打到右側密林；lay-up 注意右側球道沙坑，果嶺雖寬但起伏使長推困難。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        587,
+        558,
+        527,
+        474
+      ]
     },
     {
       "number": 12,
       "par": 4,
       "description": "全場唯一沒有沙坑的洞。依旗位選左右球道；中央樹叢分隔兩條球道，右側有障礙區，果嶺縱深短需精準。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        439,
+        405,
+        369,
+        332
+      ]
     },
     {
       "number": 13,
       "par": 3,
       "description": "長 Par 3。左側有大型深沙坑，右側避開沙坑時也要留意障礙區；果嶺遠端向障礙區下坡。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        192,
+        163,
+        131,
+        110
+      ]
     },
     {
       "number": 14,
       "par": 4,
       "description": "長且困難的 Par 4。開球瞄準球道沙坑右側；沙坑後往障礙區下坡，第二桿需精確控制距離。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        453,
+        420,
+        380,
+        336
+      ]
     },
     {
       "number": 15,
       "par": 4,
       "description": "短 Par 4。建議開球停在沙坑前方；沙坑脊線會遮擋第二桿視線，短鐵攻果嶺較合適。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        368,
+        325,
+        303,
+        232
+      ]
     },
     {
       "number": 16,
       "par": 3,
       "description": "不同梯台帶來不同果嶺形狀：藍/金梯台看起來較寬淺，白/紅梯台則較窄深；果嶺中央有陡坡。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        191,
+        172,
+        132,
+        105
+      ]
     },
     {
       "number": 17,
       "par": 5,
       "description": "Par 5。左側稜線方向可建立進攻路線；第二桿需越過兩個沙坑並在障礙區前 lay-up，避免落在狹窄球道。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        603,
+        567,
+        524,
+        482
+      ]
     },
     {
       "number": 18,
       "par": 4,
       "description": "中距離 Par 4。可選擇直接攻果嶺或保守以兩個沙坑方向開球；果嶺由右向左朝水邊傾斜，瞄準旗位右側。",
       "image": null,
-      "yardages": []
+      "yardages": [
+        393,
+        354,
+        320,
+        276
+      ]
     }
   ]
 }
