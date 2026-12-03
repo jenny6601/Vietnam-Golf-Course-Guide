@@ -1,12 +1,1 @@
-{
-  "name": "Vietnam Golf Guide",
-  "short_name": "Golf Guide",
-  "lang": "zh-Hant",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f3f6f4",
-  "theme_color": "#103d35",
-  "description": "越南三座球場18洞隨身攻略",
-  "icons": []
-}
+{"name":"Hanoi Golf Guide","short_name":"Hanoi Golf","lang":"zh-Hant","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f6f4","theme_color":"#103d35","description":"河內三座高爾夫球場逐洞攻略與記分","icons":[]}
