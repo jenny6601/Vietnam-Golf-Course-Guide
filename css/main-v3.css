@@ -137,3 +137,31 @@
     margin:0 !important;
   }
 }
+
+
+/* V3.9: compact tee selector, strong tee colors, remove tee legend */
+#holeView #teeLegend{display:none !important;}
+#holeView .tee-cards{gap:7px;margin:8px 0 8px;}
+#holeView .tee-card{
+  min-height:62px;
+  height:62px;
+  padding:4px 2px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:2px solid transparent;
+  border-radius:12px;
+  opacity:1;
+}
+#holeView .tee-card b{font-size:21px;line-height:1.1;color:inherit;}
+#holeView .tee-card small{display:none !important;}
+#holeView .tee-card.tee-gold{background:#f2c400;color:#172b27;}
+#holeView .tee-card.tee-blue{background:#1456c0;color:#fff;}
+#holeView .tee-card.tee-white{background:#fff;color:#172b27;border-color:#d5d9d7;}
+#holeView .tee-card.tee-red{background:#e51b36;color:#fff;}
+#holeView .tee-card.selected{border:3px solid var(--forest);box-shadow:0 0 0 2px #103d3520;}
+@media(max-width:600px){
+  #holeView .tee-cards{gap:6px;margin:6px 0 7px;}
+  #holeView .tee-card{height:58px;min-height:58px;padding:3px 1px;}
+  #holeView .tee-card b{font-size:20px;}
+}
