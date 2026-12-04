@@ -1,1 +1,63 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#103d35"><meta name="description" content="河內三座高爾夫球場逐洞攻略與即時記分"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./css/main.css"><title>Hanoi Golf Guide｜河內高爾夫攻略</title></head><body><header><h1>⛳ Hanoi Golf Guide</h1><p>三座球場・54 洞實戰攻略｜記分、推桿、個人筆記</p></header><main class="wrap"><nav class="tabs" id="courseTabs"></nav><section class="panel"><div class="headrow"><div><h2 id="courseName">載入中…</h2><div class="muted" id="courseMeta"></div></div><a id="officialLink" target="_blank" rel="noopener">官方球場資料 ↗</a></div><div class="toolbar"><strong>球洞導覽</strong><div class="line"><select id="half"><option value="all">全部 18 洞</option><option value="front">前九洞</option><option value="back">後九洞</option></select><select id="teeSelect" aria-label="選擇梯台"></select></div></div><div class="holegrid" id="holeGrid"></div></section><div class="contentgrid"><section class="card"><div class="holehead"><h3 id="holeName">Hole 01</h3><span class="par" id="holePar">Par —</span></div><div class="stats" id="yardages"></div><div class="tee-legend hidden" id="teeLegend"><span><i class="dot red"></i>Red Tee 紅梯</span><span><i class="dot white"></i>White Tee 白梯</span></div><div class="mapwrap" id="mapArea"><div class="mapempty">球道圖</div></div><div class="muted" id="teePinNote"></div><h3>球洞攻略</h3><p class="desc" id="description">資料載入中…</p><h4>實戰提醒</h4><p class="desc" id="tip">依現場狀況調整。</p></section><section class="card"><h3>本洞即時記分</h3><div class="scoregrid"><div class="scorebox"><label for="strokes">本洞桿數</label><input id="strokes" type="number" min="1" max="20" inputmode="numeric" placeholder="輸入桿數"></div><div class="scorebox"><label for="putts">推桿數</label><input id="putts" type="number" min="0" max="10" inputmode="numeric" placeholder="輸入推桿"></div></div><h4>本洞筆記</h4><textarea class="note" id="roundNote" placeholder="記錄球桿、落點、果嶺判讀、失誤原因…"></textarea><div class="totals"><div class="total"><b id="outTotal">—</b><small>OUT</small></div><div class="total"><b id="inTotal">—</b><small>IN</small></div><div class="total"><b id="grandTotal">—</b><small>TOTAL</small></div></div><p class="muted" id="scoreDetail">尚未輸入成績</p><div class="actions"><button class="action" id="newRound">新球局</button><button class="action primary" id="showScorecard">完整計分卡</button></div><div id="scorecard" class="hidden"></div><div class="actions"><button class="action" id="prev">← 上一洞</button><button class="action primary" id="next">下一洞 →</button></div><p class="muted" id="holeProgress"></p></section></div><p class="warning">球場基本資料與個人球局分開保存。碼數、Par、障礙與戰術未核實前會保留待確認狀態；現場球場公告及實際旗位優先。</p></main><footer>Hanoi Golf Guide · 個人實戰攻略工具</footer><script src="./js/app.js"></script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#103d35"><meta name="description" content="河內三座高爾夫球場逐洞攻略與即時記分">
+<link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./css/main.css">
+<title>Hanoi Golf Guide｜河內高爾夫攻略</title>
+</head>
+<body>
+<header><h1>⛳ Hanoi Golf Guide</h1><p>三座球場・54 洞實戰攻略｜記分、推桿、個人筆記</p></header>
+<main class="wrap">
+<section id="homeView">
+<nav class="tabs" id="courseTabs"></nav>
+<section class="panel">
+<div class="headrow"><div><h2 id="courseName">載入中…</h2><div class="muted" id="courseMeta"></div></div><a id="officialLink" target="_blank" rel="noopener">官方球場資料 ↗</a></div>
+<div class="toolbar"><strong>選擇球洞</strong><div class="line"><select id="half"><option value="all">全部 18 洞</option><option value="front">前九洞</option><option value="back">後九洞</option></select></div></div>
+<div class="holegrid" id="holeGrid"></div>
+</section>
+</section>
+<section id="holeView" class="hidden">
+<div class="hole-nav">
+<button class="hole-nav-btn" id="prevHole" aria-label="上一洞">← <span id="prevHoleNum">18</span></button>
+<h2 id="holeTitle">Hole 01</h2>
+<button class="hole-nav-btn" id="nextHole" aria-label="下一洞"><span id="nextHoleNum">02</span> →</button>
+</div>
+<section class="card hole-card">
+<div class="holehead"><span class="par" id="holePar">Par —</span></div>
+<div class="tee-cards" id="teeCards"></div>
+<div class="tee-legend hidden" id="teeLegend"><span><i class="dot red"></i>Red Tee 紅梯</span><span><i class="dot white"></i>White Tee 白梯</span></div>
+<div class="mapwrap" id="mapArea"><div class="mapempty">球道圖</div></div>
+<div class="muted" id="teePinNote"></div>
+<p class="par3-note hidden" id="par3Note">Par 3 不標示 200 碼第一桿落點。</p>
+<h3>球洞攻略</h3><p class="desc" id="description">資料載入中…</p>
+<h4>實戰提醒</h4><p class="desc" id="tip">依現場狀況調整。</p>
+<div class="hole-actions">
+<button class="action primary score-open" id="openScore">記分</button>
+<button class="action" id="nextAfterScore">下一洞 →</button>
+<button class="action home-action" id="backHome">回首頁選洞</button>
+</div>
+<p class="muted" id="holeProgress"></p>
+</section>
+</section>
+<p class="warning">球場基本資料與個人球局分開保存。碼數、Par、障礙與戰術未核實前會保留待確認狀態；現場球場公告及實際旗位優先。</p>
+</main>
+<dialog id="scoreDialog" class="score-dialog">
+<form method="dialog" id="scoreForm">
+<div class="dialog-head"><h2>本洞記分</h2><button class="close-dialog" id="closeScore" aria-label="關閉">×</button></div>
+<p class="muted" id="scoreHoleLabel">Hole 01</p>
+<div class="scoregrid">
+<div class="scorebox"><label for="strokes">本洞桿數</label><input id="strokes" type="number" min="1" max="20" inputmode="numeric" placeholder="輸入桿數"></div>
+<div class="scorebox"><label for="putts">推桿數</label><input id="putts" type="number" min="0" max="10" inputmode="numeric" placeholder="輸入推桿"></div>
+</div>
+<h4>本洞筆記</h4><textarea class="note" id="roundNote" placeholder="記錄球桿、落點、果嶺判讀、失誤原因…"></textarea>
+<div class="totals"><div class="total"><b id="outTotal">—</b><small>OUT</small></div><div class="total"><b id="inTotal">—</b><small>IN</small></div><div class="total"><b id="grandTotal">—</b><small>TOTAL</small></div></div>
+<p class="muted" id="scoreDetail">尚未輸入成績</p>
+<div class="actions"><button type="button" class="action" id="newRound">新球局</button><button type="button" class="action" id="showScorecard">完整計分卡</button></div>
+<div id="scorecard" class="hidden"></div>
+<button type="button" class="action primary save-score" id="saveScore">儲存本洞成績</button>
+</form>
+</dialog>
+<footer>Hanoi Golf Guide · 個人實戰攻略工具</footer>
+<script src="./js/app.js"></script>
+</body></html>
