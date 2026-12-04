@@ -80,3 +80,30 @@
     object-position:initial !important;
   }
 }
+
+
+/* V3.6: force the course map image to use the full available mobile width */
+@media (max-width: 600px) {
+  #holeView .mapwrap {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    display: block !important;
+    overflow: visible !important;
+    text-align: left !important;
+  }
+  #holeView .mapwrap > img#courseImage {
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    object-fit: fill !important;
+  }
+}
