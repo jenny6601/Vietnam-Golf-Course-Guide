@@ -22,7 +22,14 @@
         245
       ],
       "description": "短左狗腿，需越過水面。完美開球可接近果嶺，但左側樹木與右側水障礙風險高；果嶺左側有發球台看不到的大沙坑。",
-      "image": "images/kings-island/hole-01.webp"
+      "image": "images/kings-island/hole-01.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 35,
+        "yPercent": 57,
+        "status": "schematic",
+        "note": "中央球道方向，避開左樹與右水"
+      }
     },
     {
       "number": 2,
@@ -34,7 +41,14 @@
         385
       ],
       "description": "上坡越過丘陵的 Par 5。左側球道沙坑迫使多數球員往右；長打者可越過沙坑爭取兩桿上果嶺，攻果嶺時留意左沙坑與右樹。",
-      "image": "images/kings-island/hole-02.webp"
+      "image": "images/kings-island/hole-02.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 43,
+        "yPercent": 57,
+        "status": "schematic",
+        "note": "右側安全球道，避開左側沙坑"
+      }
     },
     {
       "number": 3,
@@ -58,7 +72,14 @@
         264
       ],
       "description": "短但狹窄的 Par 4。右側整段水障礙、左側樹木；左側有安全區，但第二桿可能受樹影響。",
-      "image": "images/kings-island/hole-04.webp"
+      "image": "images/kings-island/hole-04.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 55,
+        "yPercent": 56,
+        "status": "schematic",
+        "note": "偏左安全區，避開右側水障礙"
+      }
     },
     {
       "number": 5,
@@ -70,7 +91,14 @@
         262
       ],
       "description": "右狗腿，右側沿線有水。開球可評估越水縮短距離；落點理想可用短鐵攻果嶺。",
-      "image": "images/kings-island/hole-05.webp"
+      "image": "images/kings-island/hole-05.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 61,
+        "yPercent": 57,
+        "status": "schematic",
+        "note": "球道中左側，避開右側沿線水"
+      }
     },
     {
       "number": 6,
@@ -82,7 +110,14 @@
         195
       ],
       "description": "短上坡 Par 4。建議考慮不用 Driver，停在球道兩側大型沙坑之前；長直球可接近果嶺。",
-      "image": "images/kings-island/hole-06.webp"
+      "image": "images/kings-island/hole-06.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 49,
+        "yPercent": 58,
+        "status": "schematic",
+        "note": "沙坑前方安全區，避免長打穿越落點"
+      }
     },
     {
       "number": 7,
@@ -94,7 +129,14 @@
         483
       ],
       "description": "左狗腿 Par 5，開球方向精準度重要。球道兩側有側面水障礙，落球區沙坑多；雖可兩桿上果嶺，但果嶺周圍沙坑防守嚴密。",
-      "image": "images/kings-island/hole-07.webp"
+      "image": "images/kings-island/hole-07.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 52,
+        "yPercent": 62,
+        "status": "schematic",
+        "note": "狗腿轉折前的球道安全區"
+      }
     },
     {
       "number": 8,
@@ -118,7 +160,14 @@
         318
       ],
       "description": "前九洞收尾的高難度 Par 4。左側樹林有側面水障礙，右側長沙坑外側也有水；第二桿需完整越過水障礙上果嶺。",
-      "image": "images/kings-island/hole-09.webp"
+      "image": "images/kings-island/hole-09.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 48,
+        "yPercent": 58,
+        "status": "schematic",
+        "note": "落點需避開兩側水障礙與長沙坑"
+      }
     },
     {
       "number": 10,
@@ -130,7 +179,14 @@
         411
       ],
       "description": "短 Par 5，發球落球區寬。略右狗腿，右側開球線有利兩桿攻果嶺；果嶺抬高，前方及左側有深沙坑。",
-      "image": "images/kings-island/hole-10.webp"
+      "image": "images/kings-island/hole-10.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 57,
+        "yPercent": 56,
+        "status": "schematic",
+        "note": "右側球道方向，保留攻果嶺角度"
+      }
     },
     {
       "number": 11,
@@ -142,7 +198,14 @@
         289
       ],
       "description": "中距離 Par 4，左側全線臨水。果嶺略高且很小，需精準控制距離；球車道右側約 280 碼處另有隱藏水障礙。",
-      "image": "images/kings-island/hole-11.webp"
+      "image": "images/kings-island/hole-11.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 54,
+        "yPercent": 57,
+        "status": "schematic",
+        "note": "偏右球道，避開左側水與隱藏水障礙"
+      }
     },
     {
       "number": 12,
@@ -166,7 +229,14 @@
         387
       ],
       "description": "上坡左狗腿 Par 5。開球避開左側池塘，也不要過度保守打進右側樹林；第二桿沿左側球道可避開右沙坑。",
-      "image": "images/kings-island/hole-13.webp"
+      "image": "images/kings-island/hole-13.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 45,
+        "yPercent": 57,
+        "status": "schematic",
+        "note": "球道中段偏右，避開左側池塘"
+      }
     },
     {
       "number": 14,
@@ -190,7 +260,14 @@
         305
       ],
       "description": "左狗腿 Par 4，左側全線水障礙。開球需落在水障礙與右側沙坑之間；果嶺由後向前傾斜，後方有大型沙坑。",
-      "image": "images/kings-island/hole-15.webp"
+      "image": "images/kings-island/hole-15.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 53,
+        "yPercent": 59,
+        "status": "schematic",
+        "note": "水障礙與右側沙坑之間的球道"
+      }
     },
     {
       "number": 16,
@@ -214,7 +291,14 @@
         405
       ],
       "description": "短 Par 5。開球需準確；長打者使用 Driver 可能打到隱藏湖泊。第二桿下坡越過池塘及大型球道沙坑。",
-      "image": "images/kings-island/hole-17.webp"
+      "image": "images/kings-island/hole-17.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 48,
+        "yPercent": 58,
+        "status": "schematic",
+        "note": "先確認隱藏湖泊位置，避免長打越過安全區"
+      }
     },
     {
       "number": 18,
@@ -226,7 +310,14 @@
         283
       ],
       "description": "湖景收尾右狗腿 Par 4。左側全線障礙，右側球道沙坑會攔截許多開球；果嶺前有土堤及左側沙坑。",
-      "image": "images/kings-island/hole-18.webp"
+      "image": "images/kings-island/hole-18.webp",
+      "landing200": {
+        "distanceYd": 200,
+        "xPercent": 55,
+        "yPercent": 58,
+        "status": "schematic",
+        "note": "球道中段偏右，避開左側障礙與右沙坑"
+      }
     }
   ]
 }
