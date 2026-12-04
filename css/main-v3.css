@@ -112,3 +112,28 @@
 /* V3.7: map fills the available width and grows proportionally in height */
 #holeView #mapArea{width:100%;max-width:100%;height:auto;min-height:0;max-height:none;display:block;overflow:visible;}
 #holeView #mapArea img{display:block;width:100% !important;height:auto !important;max-width:100% !important;max-height:none !important;object-fit:fill !important;}
+
+/* V3.8: explicit sizing for the actual course image element */
+@media(max-width:600px){
+  #holeView .hole-card #mapArea{
+    display:block !important;
+    width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    overflow:visible !important;
+    text-align:left !important;
+  }
+  #holeView .hole-card #mapArea > img#courseImage{
+    display:block !important;
+    width:100% !important;
+    min-width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    object-fit:unset !important;
+    margin:0 !important;
+  }
+}
