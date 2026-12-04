@@ -49,12 +49,12 @@
 <div class="scorebox"><label for="strokes">本洞桿數</label><input id="strokes" type="number" min="1" max="20" inputmode="numeric" placeholder="輸入桿數"></div>
 <div class="scorebox"><label for="putts">推桿數</label><input id="putts" type="number" min="0" max="10" inputmode="numeric" placeholder="輸入推桿"></div>
 </div>
+<button type="button" class="action primary save-score" id="saveScore">儲存本洞成績</button>
 <h4>本洞筆記</h4><textarea class="note" id="roundNote" placeholder="記錄球桿、落點、果嶺判讀、失誤原因…"></textarea>
 <div class="totals"><button type="button" class="total total-link" id="outTotal" aria-label="查看前九洞成績"><b>—</b><small>OUT</small></button><button type="button" class="total total-link" id="inTotal" aria-label="查看後九洞成績"><b>—</b><small>IN</small></button><div class="total"><b id="grandTotal">—</b><small>TOTAL</small></div></div>
 <p class="muted" id="scoreDetail">尚未輸入成績</p>
 <div class="actions"><button type="button" class="action" id="newRound">新球局</button><button type="button" class="action" id="showScorecard">完整計分卡</button></div>
 <div id="scorecard" class="hidden"></div>
-<button type="button" class="action primary save-score" id="saveScore">儲存本洞成績</button>
 </form>
 </dialog>
 <footer>Hanoi Golf Guide · 個人實戰攻略工具</footer>
