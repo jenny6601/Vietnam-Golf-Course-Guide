@@ -53,6 +53,38 @@
             "status": "pending"
           }
         }
+      },
+      "tip": "第一桿策略（初版）：本洞為短左狗腿，需先越過水面。優先確保越水並把球留在可見球道區，不宜只追求最大距離。依球場逐洞說明，左側樹木、右側水障礙均有風險；果嶺左側另有發球台視線不易察覺的沙坑。攻果嶺前再次確認旗位及左側沙坑。",
+      "strategy": {
+        "status": "textual-risk-review-v1",
+        "sourceBasis": [
+          "使用者提供的第1洞球道圖",
+          "現有Kings Island第1洞逐洞描述"
+        ],
+        "teeShot": "短左狗腿；先確保越水，控制球留在可見球道區。",
+        "hazards": [
+          {
+            "type": "water",
+            "side": "右側及發球區前方需越過水面",
+            "risk": "high"
+          },
+          {
+            "type": "trees",
+            "side": "左側",
+            "risk": "medium"
+          },
+          {
+            "type": "bunker",
+            "side": "果嶺左側，發球台視線不易察覺",
+            "risk": "high"
+          }
+        ],
+        "landingTarget": {
+          "distanceYd": 200,
+          "coordinates": null,
+          "status": "not-calibrated"
+        },
+        "caution": "圖面沒有比例尺或梯台座標；目前只建立風險與策略文字，不推定精確200碼落點。"
       }
     },
     {
