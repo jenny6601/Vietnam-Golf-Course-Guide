@@ -25,10 +25,34 @@
       "image": "images/kings-island/hole-01.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 35,
-        "yPercent": 57,
-        "status": "schematic",
-        "note": "中央球道方向，避開左樹與右水"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -44,10 +68,34 @@
       "image": "images/kings-island/hole-02.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 43,
-        "yPercent": 57,
-        "status": "schematic",
-        "note": "右側安全球道，避開左側沙坑"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -75,10 +123,34 @@
       "image": "images/kings-island/hole-04.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 55,
-        "yPercent": 56,
-        "status": "schematic",
-        "note": "偏左安全區，避開右側水障礙"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -94,10 +166,34 @@
       "image": "images/kings-island/hole-05.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 61,
-        "yPercent": 57,
-        "status": "schematic",
-        "note": "球道中左側，避開右側沿線水"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -113,10 +209,34 @@
       "image": "images/kings-island/hole-06.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 49,
-        "yPercent": 58,
-        "status": "schematic",
-        "note": "沙坑前方安全區，避免長打穿越落點"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -132,10 +252,34 @@
       "image": "images/kings-island/hole-07.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 52,
-        "yPercent": 62,
-        "status": "schematic",
-        "note": "狗腿轉折前的球道安全區"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -163,10 +307,34 @@
       "image": "images/kings-island/hole-09.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 48,
-        "yPercent": 58,
-        "status": "schematic",
-        "note": "落點需避開兩側水障礙與長沙坑"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -182,10 +350,34 @@
       "image": "images/kings-island/hole-10.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 57,
-        "yPercent": 56,
-        "status": "schematic",
-        "note": "右側球道方向，保留攻果嶺角度"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -201,10 +393,34 @@
       "image": "images/kings-island/hole-11.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 54,
-        "yPercent": 57,
-        "status": "schematic",
-        "note": "偏右球道，避開左側水與隱藏水障礙"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -232,10 +448,34 @@
       "image": "images/kings-island/hole-13.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 45,
-        "yPercent": 57,
-        "status": "schematic",
-        "note": "球道中段偏右，避開左側池塘"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -263,10 +503,34 @@
       "image": "images/kings-island/hole-15.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 53,
-        "yPercent": 59,
-        "status": "schematic",
-        "note": "水障礙與右側沙坑之間的球道"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -294,10 +558,34 @@
       "image": "images/kings-island/hole-17.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 48,
-        "yPercent": 58,
-        "status": "schematic",
-        "note": "先確認隱藏湖泊位置，避免長打越過安全區"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     },
     {
@@ -313,10 +601,34 @@
       "image": "images/kings-island/hole-18.webp",
       "landing200": {
         "distanceYd": 200,
-        "xPercent": 55,
-        "yPercent": 58,
-        "status": "schematic",
-        "note": "球道中段偏右，避開左側障礙與右沙坑"
+        "calibrationStatus": "pending",
+        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "teeTargets": {
+          "Gold": {
+            "tee": "Gold",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Blue": {
+            "tee": "Blue",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "White": {
+            "tee": "White",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          },
+          "Red": {
+            "tee": "Red",
+            "xPercent": null,
+            "yPercent": null,
+            "status": "pending"
+          }
+        }
       }
     }
   ]
