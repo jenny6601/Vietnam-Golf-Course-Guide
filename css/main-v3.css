@@ -170,3 +170,8 @@
 .total-link{width:100%;border:0;cursor:pointer;font:inherit;background:var(--forest);color:#fff;}
 .total-link:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
 .total-link:active{transform:translateY(1px);}
+
+/* V3.12: replace homepage warning/footer with selected course hero image */
+.course-cover{margin:14px 0 18px;border-radius:16px;overflow:hidden;background:#e8efea;box-shadow:0 4px 16px #183b3010;}
+.course-cover img{display:block;width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover;object-position:center;}
+@media(min-width:700px){.course-cover img{max-height:440px;}}
