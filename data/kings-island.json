@@ -58,7 +58,7 @@
           }
         }
       },
-      "tip": "第一桿策略（初版）：本洞為短左狗腿，需先越過水面。優先確保越水並把球留在可見球道區，不宜只追求最大距離。依球場逐洞說明，左側樹木、右側水障礙均有風險；果嶺左側另有發球台視線不易察覺的沙坑。攻果嶺前再次確認旗位及左側沙坑。",
+      "tip": "開球先處理越水與左狗腿方向，優先把球留在可見球道，不以最大距離為唯一目標。第二桿攻果嶺前，特別確認果嶺左側發球台視線不易看見的大沙坑；同時避開左樹與右水。",
       "strategy": {
         "status": "textual-risk-review-v1",
         "sourceBasis": [
@@ -89,7 +89,8 @@
           "status": "not-calibrated"
         },
         "caution": "圖面沒有比例尺或梯台座標；目前只建立風險與策略文字，不推定精確200碼落點。"
-      }
+      },
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 2,
@@ -136,7 +137,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "上坡 Par 5，開球方向以避開左側球道沙坑為先，依描述可考慮往右側保留安全空間。第二桿再評估是否有條件越過沙坑爭取兩桿上果嶺；若不確定，採分段推進。攻果嶺時留意左沙坑與右側樹木。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 3,
@@ -148,7 +151,9 @@
         80
       ],
       "description": "湖景環繞的 Par 3。短或偏右容易下水；雙層果嶺前、右側及後方都有沙坑。",
-      "image": "images/kings-island/hole-03.webp"
+      "image": "images/kings-island/hole-03.webp",
+      "tip": "湖景 Par 3，先確認當日旗位與實際距離，避免短球或偏右入水。選桿以能安全到達果嶺為主，並把果嶺前、右側及後方沙坑納入落點判斷；雙層果嶺需留意旗位所在層面。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 4,
@@ -195,7 +200,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "狹窄短 Par 4，開球以留在安全球道為先，右側整段水障礙不可冒險，左側雖有安全區但可能受樹木影響第二桿。發球前先選擇能保留清楚攻果嶺視線的位置，不要只追求距離。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 5,
@@ -242,7 +249,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "右狗腿 Par 4，開球先判斷是否有足夠把握越過右側沿線水障礙；若沒有，採保守線路留在球道。若落點理想，第二桿可用較短球桿攻果嶺；不要為縮短距離而把球打進水障礙。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 6,
@@ -289,7 +298,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "短上坡 Par 4，依球道描述可考慮不用 Driver，將開球控制在球道兩側大型沙坑之前。長直球有機會接近果嶺，但需先確認沙坑位置與可用落球區，避免為了接近果嶺而進入沙坑。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 7,
@@ -336,7 +347,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "左狗腿 Par 5，開球方向與落點控制比單純距離重要。球道兩側有側面水障礙且落球區沙坑多，先選擇能避開主要障礙的線路。第二桿再評估推進距離；即使有機會兩桿上果嶺，也要考慮果嶺周圍密集沙坑的風險。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 8,
@@ -348,7 +361,9 @@
         117
       ],
       "description": "越水 Par 3，果嶺前、左側及後方有沙坑。",
-      "image": "images/kings-island/hole-08.webp"
+      "image": "images/kings-island/hole-08.webp",
+      "tip": "越水 Par 3，先確認足夠越過水面的選桿與擊球距離，避免短球。落點以果嶺安全區為主，並留意果嶺前、左側及後方沙坑；旗位若靠近邊緣，不必勉強直接攻旗。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 9,
@@ -395,7 +410,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "高難度 Par 4，開球要避開左側樹林與側面水障礙，也要留意右側長沙坑外側的水。第二桿必須完整越過水障礙才能上果嶺，先確認剩餘距離與安全越障能力；若把握不足，優先選擇安全策略而非勉強攻旗。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 10,
@@ -442,7 +459,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "短 Par 5，發球落球區較寬，開球可考慮略偏右的路線，為後續推進創造角度。是否兩桿攻果嶺需看實際落點與球況；果嶺抬高，前方及左側深沙坑是攻果嶺時的主要風險。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 11,
@@ -489,7 +508,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "中距離 Par 4，開球需避開左側全線水障礙，並留意球車道右側約 280 碼處的隱藏水障礙，不宜只依可見球道判斷安全距離。第二桿重點是控制距離與方向，因果嶺較高且面積小，避免過度追求旗位。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 12,
@@ -501,7 +522,9 @@
         164
       ],
       "description": "長下坡 Par 3，實際可能比標示距離短；果嶺左右兩側有沙坑。",
-      "image": "images/kings-island/hole-12.webp"
+      "image": "images/kings-island/hole-12.webp",
+      "tip": "長下坡 Par 3，標示距離可能高於實際擊球需求，但仍應依當日風向、旗位與實際球位判斷，不直接套用固定減碼。果嶺左右兩側有沙坑，優先打上安全果嶺區，避免偏向兩側。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 13,
@@ -548,7 +571,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "上坡左狗腿 Par 5，開球避開左側池塘，也不要過度保守而把球送進右側樹林。第二桿沿左側球道推進，可避開右側沙坑；攻果嶺前再確認剩餘距離與上坡影響，不勉強追求兩桿上果嶺。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 14,
@@ -560,7 +585,9 @@
         141
       ],
       "description": "下坡 Par 3，果嶺兩側有沙坑並由左向右傾斜；右曲球可能滾入右側沙坑。",
-      "image": "images/kings-island/hole-14.webp"
+      "image": "images/kings-island/hole-14.webp",
+      "tip": "下坡 Par 3，果嶺由左向右傾斜，兩側都有沙坑。選桿與落點需考慮下坡及果嶺傾斜，優先把球留在果嶺較安全區域；右曲球尤其要避免滾入右側沙坑。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 15,
@@ -607,7 +634,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "左狗腿 Par 4，左側全線水障礙，開球應以留在水障礙與右側沙坑之間的球道為目標。第二桿攻果嶺時，留意果嶺由後向前傾斜，並避免打過果嶺進入後方大型沙坑。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 16,
@@ -619,7 +648,9 @@
         115
       ],
       "description": "招牌島型果嶺 Par 3。後方梯台約 226 碼，果嶺前方與右側有大型沙坑，偏差球會落水。",
-      "image": "images/kings-island/hole-16.webp"
+      "image": "images/kings-island/hole-16.webp",
+      "tip": "招牌島型果嶺 Par 3，需完整越過水面。果嶺前方與右側有大型沙坑，偏差球可能落水；先選擇足以安全到達果嶺的球桿與方向，不宜只追旗位。後方梯台距離較長，需特別核對實際使用梯台。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 17,
@@ -666,7 +697,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "短 Par 5，開球務必控制距離，因使用 Driver 可能打到視線不易察覺的隱藏湖泊。第二桿需下坡越過池塘及大型球道沙坑，先確認越障距離與落點空間；不確定時分段推進。",
+      "strategyTextStatus": "based-on-current-hole-description"
     },
     {
       "number": 18,
@@ -713,7 +746,9 @@
             "distanceYd": 150
           }
         }
-      }
+      },
+      "tip": "湖景收尾右狗腿 Par 4，左側全線有障礙，右側球道沙坑會攔截不少開球。開球先選擇避開右側沙坑且不靠近左側障礙的安全線。第二桿攻果嶺時留意果嶺前土堤及左側沙坑。",
+      "strategyTextStatus": "based-on-current-hole-description"
     }
   ]
 }
