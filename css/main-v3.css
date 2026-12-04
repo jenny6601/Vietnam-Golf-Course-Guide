@@ -57,3 +57,20 @@
     object-position:center top;
   }
 }
+
+/* V3.3: dynamically fill the visible space with the hole map */
+@media(max-width:600px){
+  #holeView .hole-card{display:flex;flex-direction:column}
+  #holeView #mapArea{
+    flex:0 0 auto;width:100%;height:var(--map-viewport-height,420px);
+    min-height:var(--map-viewport-height,420px);margin:6px 0 10px;padding:0;
+    overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff;
+  }
+  #holeView #mapArea img{
+    display:block;width:100%;height:100%;max-width:100%;max-height:100%;
+    object-fit:contain;object-position:center center;
+  }
+  #holeView #teePinNote,#holeView #par3Note,#holeView .hole-card h3,
+  #holeView .hole-card h4,#holeView .hole-card .desc,#holeView .hole-actions,
+  #holeView #holeProgress{flex-shrink:0}
+}
