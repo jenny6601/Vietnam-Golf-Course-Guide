@@ -31,8 +31,10 @@ $('holeProgress').textContent='第 '+h.number+' / 18 洞';$('nextAfterScore').di
 function fitMapToViewport(){
   const area=$('mapArea');
   if(!area || $('holeView').classList.contains('hidden')) return;
+  const viewportHeight=window.visualViewport ? window.visualViewport.height : document.documentElement.clientHeight;
   const top=area.getBoundingClientRect().top;
-  const available=Math.max(320,window.innerHeight-top-10);
+  const available=Math.max(300,Math.floor(viewportHeight-top-8));
+  area.style.setProperty('--hole-map-height',available+'px');
   area.style.height=available+'px';
   area.style.minHeight=available+'px';
 }
@@ -82,3 +84,4 @@ $('showScorecard').onclick=()=>{$('scorecard').classList.toggle('hidden');if(!$(
 init();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
 window.addEventListener('resize',()=>requestAnimationFrame(fitMapToViewport));
+if(window.visualViewport){window.visualViewport.addEventListener('resize',()=>requestAnimationFrame(fitMapToViewport));}
