@@ -1,4 +1,4 @@
-const CACHE='hanoi-golf-guide-v4';
+const CACHE='hanoi-golf-guide-v5';
 const CORE=[
   './','./index.html','./manifest.json','./css/main.css','./js/app.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
@@ -37,7 +37,25 @@ const CORE=[
   './images/van-tri/hole-15.jpg',
   './images/van-tri/hole-16.jpg',
   './images/van-tri/hole-17.jpg',
-  './images/van-tri/hole-18.jpg'
+  './images/van-tri/hole-18.jpg',
+  './images/kings-island/hole-01.webp',
+  './images/kings-island/hole-02.webp',
+  './images/kings-island/hole-03.webp',
+  './images/kings-island/hole-04.webp',
+  './images/kings-island/hole-05.webp',
+  './images/kings-island/hole-06.webp',
+  './images/kings-island/hole-07.webp',
+  './images/kings-island/hole-08.webp',
+  './images/kings-island/hole-09.webp',
+  './images/kings-island/hole-10.webp',
+  './images/kings-island/hole-11.webp',
+  './images/kings-island/hole-12.webp',
+  './images/kings-island/hole-13.webp',
+  './images/kings-island/hole-14.webp',
+  './images/kings-island/hole-15.webp',
+  './images/kings-island/hole-16.webp',
+  './images/kings-island/hole-17.webp',
+  './images/kings-island/hole-18.webp'
 ];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
