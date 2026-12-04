@@ -26,31 +26,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       },
@@ -101,31 +105,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -156,31 +164,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -199,31 +211,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -242,31 +258,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -285,31 +305,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -340,31 +364,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -383,31 +411,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -426,31 +458,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -481,31 +517,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -536,31 +576,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -591,31 +635,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
@@ -634,31 +682,35 @@
       "landing200": {
         "distanceYd": 200,
         "calibrationStatus": "pending",
-        "calibrationNote": "需依此梯台發球區、球道中心線及圖面比例尺逐洞校準；目前不顯示未驗證座標。",
+        "calibrationNote": "White tee target 200 yd; Red tee target 150 yd. Gold/Blue distance pending confirmation. All coordinates require tee and fairway map calibration.",
         "teeTargets": {
           "Gold": {
             "tee": "Gold",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "Blue": {
             "tee": "Blue",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": null
           },
           "White": {
             "tee": "White",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 200
           },
           "Red": {
             "tee": "Red",
             "xPercent": null,
             "yPercent": null,
-            "status": "pending"
+            "status": "pending",
+            "distanceYd": 150
           }
         }
       }
