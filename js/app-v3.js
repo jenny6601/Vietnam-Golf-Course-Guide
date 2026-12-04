@@ -34,7 +34,12 @@ function score(){return roundScores[hole().number]||{strokes:'',putts:'',note:''
 function renderScore(){const s=score();$('strokes').value=s.strokes??'';$('putts').value=s.putts??'';$('roundNote').value=s.note??'';$('scoreHoleLabel').textContent=courses[courseIndex].shortName+' · Hole '+String(hole().number).padStart(2,'0');$('scoreDialogTitle').textContent='第 '+String(hole().number).padStart(2,'0')+' 洞記分';totals()}
 async function changeScore(){roundScores[hole().number]={strokes:$('strokes').value===''?'':Number($('strokes').value),putts:$('putts').value===''?'':Number($('putts').value),note:$('roundNote').value};await saveRound();totals();if(!$('scorecard').classList.contains('hidden'))renderScorecard()}
 function totals(){let out=0,inn=0,fo=0,fi=0,putts=0;courses[courseIndex].holes.forEach(h=>{const s=roundScores[h.number]||{};if(s.strokes!==''&&s.strokes!=null){if(h.number<10){out+=Number(s.strokes);fo++}else{inn+=Number(s.strokes);fi++}}if(s.putts!==''&&s.putts!=null)putts+=Number(s.putts)});$('outTotal').textContent=fo?out:'—';$('inTotal').textContent=fi?inn:'—';$('grandTotal').textContent=fo+fi?out+inn:'—';$('scoreDetail').textContent='已完成 '+(fo+fi)+' / 18 洞 · 推桿 '+putts}
-function renderScorecard(){const c=courses[courseIndex];$('scorecard').innerHTML='<h4>18 洞計分卡</h4><table class="score-table"><thead><tr><th>洞</th><th>Par</th><th>桿數</th><th>推桿</th></tr></thead><tbody>'+c.holes.map(h=>{const x=roundScores[h.number]||{};return '<tr><td>'+h.number+'</td><td>'+(h.par??'—')+'</td><td>'+(x.strokes||'—')+'</td><td>'+(x.putts===''||x.putts==null?'—':x.putts)+'</td></tr>'}).join('')+'</tbody></table><p class="muted">球局資料儲存於此裝置的 IndexedDB。</p>'}
+function renderScorecard(half='all'){
+ const c=courses[courseIndex];
+ const holes=c.holes.filter(h=>half==='out'?h.number<=9:half==='in'?h.number>=10:true);
+ const title=half==='out'?'OUT｜前九洞':half==='in'?'IN｜後九洞':'18 洞完整計分卡';
+ $('scorecard').innerHTML='<h4>'+title+'</h4><table class="score-table"><thead><tr><th>洞</th><th>Par</th><th>桿數</th><th>推桿</th></tr></thead><tbody>'+holes.map(h=>{const x=roundScores[h.number]||{};return '<tr><td>'+h.number+'</td><td>'+(h.par??'—')+'</td><td>'+(x.strokes||'—')+'</td><td>'+(x.putts===''||x.putts==null?'—':x.putts)+'</td></tr>'}).join('')+'</tbody></table><p class="muted">球局資料儲存於此裝置的 IndexedDB。</p>';
+}
 async function init(){
   try {
     courses = await Promise.all(COURSE_FILES.map(async f => {
@@ -71,7 +76,9 @@ $('closeScore').onclick=()=>$('scoreDialog').close();
 $('saveScore').onclick=async()=>{await changeScore();$('scoreDialog').close()};
 $('strokes').oninput=changeScore;$('putts').oninput=changeScore;$('roundNote').oninput=changeScore;
 $('newRound').onclick=async()=>{if(!confirm('開始新球局？目前球局會保留在歷史紀錄中。'))return;roundId=crypto.randomUUID?crypto.randomUUID():'round-'+Date.now();roundScores={};await saveRound();renderScore();renderHole()};
-$('showScorecard').onclick=()=>{$('scorecard').classList.toggle('hidden');if(!$('scorecard').classList.contains('hidden'))renderScorecard()};
+$('outTotal').onclick=()=>{$('scorecard').classList.remove('hidden');renderScorecard('out')};
+$('inTotal').onclick=()=>{$('scorecard').classList.remove('hidden');renderScorecard('in')};
+$('showScorecard').onclick=()=>{$('scorecard').classList.toggle('hidden');if(!$('scorecard').classList.contains('hidden'))renderScorecard('all')};
 init();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
 
