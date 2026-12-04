@@ -51,3 +51,32 @@
   #holeView .hole-actions,
   #holeView #holeProgress{margin-top:16px}
 }
+
+/* V3.5: full-width natural-ratio course image; no height-based shrinking */
+@media(max-width:600px){
+  .wrap{padding:8px}
+  #holeView{max-width:100%;margin:0}
+  .hole-nav{margin:0 0 8px}
+  #holeView .hole-card{padding:8px}
+  #holeView .tee-cards{margin:0 0 8px}
+  #holeView #mapArea{
+    display:block;
+    width:100%;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    margin:4px 0 12px;
+    padding:0;
+    overflow:visible;
+    background:transparent;
+  }
+  #holeView #mapArea img{
+    display:block;
+    width:100% !important;
+    height:auto !important;
+    max-width:100%;
+    max-height:none !important;
+    object-fit:initial !important;
+    object-position:initial !important;
+  }
+}
