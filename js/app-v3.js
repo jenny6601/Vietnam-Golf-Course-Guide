@@ -22,11 +22,21 @@ $('mapArea').innerHTML = h.image
         ? '<div class="map-overlay"><div class="landing-pin" style="left:' + teeTarget.xPercent + '%;top:' + teeTarget.yPercent + '%"><b>' + teeTarget.distanceYd + '</b><small>YD</small></div></div>'
         : '')
   : '<div class="mapempty">球道圖尚未掛載</div>';
-const img=$('courseImage');if(img)img.onerror=()=>$('mapArea').innerHTML='<div class="mapempty">球道圖檔尚未部署到 development 分支</div>';
+const img=$('courseImage');if(img){img.onload=()=>fitMapToViewport();img.onerror=()=>$('mapArea').innerHTML='<div class="mapempty">球道圖檔尚未部署到 development 分支</div>';}
 const ki=c.id==='kings-island';$('teeLegend').classList.toggle('hidden',!ki);$('par3Note').classList.toggle('hidden',h.par!==3);
 $('teePinNote').textContent=ki?(h.landing200?(()=>{const ti=c.teeNames.indexOf(selectedTee);const yd=h.yardages?.[ti];const targetYd=teeTarget?.distanceYd??null;const remain=Number.isFinite(yd)&&targetYd!==null?yd-targetYd:null;return '目前梯台：'+selectedTee+'；'+(targetYd===null?'此梯台目標距離尚待確認。':remain!==null?(remain<0?'本洞記分卡總碼數僅 '+yd+' 碼，'+targetYd+' 碼目標超過洞長約 '+Math.abs(remain)+' 碼，不適用。':'若第一桿打 '+targetYd+' 碼，依記分卡總碼數估算，理論剩餘約 '+remain+' 碼（未計狗腿、地形及實際球路）。'):'此梯台碼數待核實。')+' 目標落點仍待逐洞校準，未校準前不顯示推測標記。'})():'Par 3 不標示 200 碼第一桿落點。'):'';
-$('holeProgress').textContent='第 '+h.number+' / 18 洞';$('nextAfterScore').disabled=holeIndex===17;
+$('holeProgress').textContent='第 '+h.number+' / 18 洞';$('nextAfterScore').disabled=holeIndex===17;requestAnimationFrame(fitMapToViewport);
 }
+
+function fitMapToViewport(){
+  const area=$('mapArea');
+  if(!area || $('holeView').classList.contains('hidden')) return;
+  const top=area.getBoundingClientRect().top;
+  const available=Math.max(320,window.innerHeight-top-10);
+  area.style.height=available+'px';
+  area.style.minHeight=available+'px';
+}
+
 function score(){return roundScores[hole().number]||{strokes:'',putts:'',note:''}}
 function renderScore(){const s=score();$('strokes').value=s.strokes??'';$('putts').value=s.putts??'';$('roundNote').value=s.note??'';$('scoreHoleLabel').textContent=courses[courseIndex].shortName+' · Hole '+String(hole().number).padStart(2,'0');$('scoreDialogTitle').textContent='第 '+String(hole().number).padStart(2,'0')+' 洞記分';totals()}
 async function changeScore(){roundScores[hole().number]={strokes:$('strokes').value===''?'':Number($('strokes').value),putts:$('putts').value===''?'':Number($('putts').value),note:$('roundNote').value};await saveRound();totals();if(!$('scorecard').classList.contains('hidden'))renderScorecard()}
@@ -71,3 +81,4 @@ $('newRound').onclick=async()=>{if(!confirm('開始新球局？目前球局會�
 $('showScorecard').onclick=()=>{$('scorecard').classList.toggle('hidden');if(!$('scorecard').classList.contains('hidden'))renderScorecard()};
 init();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+window.addEventListener('resize',()=>requestAnimationFrame(fitMapToViewport));
