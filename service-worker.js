@@ -1,4 +1,4 @@
-const CACHE='hanoi-golf-guide-v8';
+const CACHE='hanoi-golf-guide-v9';
 const CORE=[
   './','./index.html','./manifest.json','./css/main.css','./js/app.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
