@@ -1,76 +1,53 @@
 :root{--forest:#103d35;--leaf:#e9f2ed;--gold:#d7b66a;--ink:#172b27;--muted:#65766f;--line:#dce6e1;--red:#d84343;--white:#fff}*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}header{background:var(--forest);color:white;padding:18px max(16px,calc((100vw - 980px)/2));position:sticky;top:0;z-index:5}header h1{font-size:20px;margin:0}header p{font-size:12px;margin:4px 0 0;color:#d5e6de}.wrap{max-width:980px;margin:auto;padding:16px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.tab,.holebtn,.action{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--forest);padding:11px 7px;font-weight:700}.tab.active,.holebtn.active,.action.primary{background:var(--forest);color:#fff;border-color:var(--forest)}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:13px;box-shadow:0 4px 16px #183b3010}.headrow,.line{display:flex;justify-content:space-between;align-items:center;gap:10px}.headrow h2{font-size:19px;margin:0}.muted{font-size:12px;color:var(--muted)}a{color:#176b57}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0}.toolbar select,.select{padding:9px;border:1px solid var(--line);border-radius:9px;background:white}.holegrid{display:grid;grid-template-columns:repeat(9,1fr);gap:7px}.holebtn{padding:12px 0;min-height:46px}.hole-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:2px 0 12px}.hole-nav h2{font-size:23px;text-align:center;margin:0;white-space:nowrap}.hole-nav-btn{border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--forest);font-weight:750;padding:11px 8px;min-width:74px}.hole-nav-btn:last-child{justify-self:end}.hole-nav-btn:disabled{opacity:.35}.hole-card{padding:16px}.holehead{display:flex;justify-content:flex-end;align-items:center}.par{background:var(--leaf);border-radius:9px;padding:7px 10px;font-weight:700}.tee-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}.tee-card{border:2px solid transparent;border-radius:11px;padding:10px 3px;text-align:center;min-width:0;color:#172b27;opacity:.88}.tee-card b{display:block;font-size:19px}.tee-card small{font-size:11px}.tee-card.selected{border-color:var(--forest);box-shadow:0 0 0 2px #103d3520;opacity:1}.tee-gold{background:#f5e7b9}.tee-blue{background:#dceafa}.tee-white{background:#f4f5f3;border-color:#e3e7e4}.tee-red{background:#f8dddd}.tee-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin:8px 0}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;border:2px solid #333;vertical-align:-1px}.dot.red{background:#e23b3b;border-color:#a51e1e}.dot.white{background:#fff;border-color:#5c6662}.mapwrap{position:relative;background:#eef3ef;border-radius:12px;overflow:hidden;text-align:center;margin:12px 0}.mapwrap img{display:block;width:100%;max-height:760px;object-fit:contain}.mapempty{padding:55px 10px;color:var(--muted)}.map-overlay{position:absolute;inset:0;pointer-events:none;z-index:2}.map-overlay .tee-pin{position:absolute;width:15px;height:15px;border-radius:50%;border:2px solid white;box-shadow:0 1px 5px #0009;transform:translate(-50%,-50%)}.landing-pin{position:absolute;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#f4c542;border:3px solid #fff;box-shadow:0 2px 8px #0008;color:#26321d;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1}.landing-pin b{font-size:13px}.landing-pin small{font-size:8px;letter-spacing:.5px}.tee-pin.red{background:var(--red)}.tee-pin.white{background:#fff;border:2px solid #46514d}.teePinNote,.par3-note{line-height:1.5}.par3-note{font-size:13px;color:var(--muted);margin:8px 0 18px}.desc{line-height:1.7;font-size:14px}.hole-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.hole-actions .home-action{grid-column:1/-1}.action{min-height:46px}.score-open{font-size:17px}.score-dialog{border:0;border-radius:18px;padding:0;width:min(94vw,480px);max-height:90vh;box-shadow:0 18px 60px #0005}.score-dialog::backdrop{background:#0a211dcc}.score-dialog form{padding:20px;max-height:90vh;overflow:auto}.dialog-head{display:flex;align-items:center;justify-content:space-between}.dialog-head h2{margin:0;font-size:22px}.close-dialog{border:0;background:#eef3ef;border-radius:50%;width:36px;height:36px;font-size:25px;color:var(--forest)}.scoregrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.scorebox{background:#f3f7f4;border-radius:10px;padding:10px}.scorebox label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.scorebox input{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px;background:white}.note{width:100%;min-height:82px;border:1px solid var(--line);border-radius:9px;padding:10px}.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.total{background:var(--forest);color:white;text-align:center;padding:10px;border-radius:10px}.total b{display:block;font-size:20px}.total small{font-size:11px;color:#d7e6df}.actions{display:flex;gap:8px;margin-top:12px}.action{flex:1}.save-score{width:100%;margin-top:14px}.score-table{width:100%;border-collapse:collapse;font-size:12px}.score-table th,.score-table td{border-bottom:1px solid var(--line);padding:7px 4px;text-align:center}.score-table th{color:var(--muted)}.warning{background:#fff6df;border:1px solid #ead8a6;padding:10px;border-radius:10px;font-size:12px;line-height:1.5}.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}#holeView{max-width:720px;margin:0 auto}@media(min-width:700px){.wrap{padding:24px}.holegrid{grid-template-columns:repeat(18,1fr)}#holeView{max-width:820px}.hole-card{padding:22px}.mapwrap img{max-height:820px}}@media(max-width:390px){.wrap{padding:12px}.hole-nav h2{font-size:20px}.hole-nav-btn{min-width:62px;padding:10px 5px}.tee-card b{font-size:17px}.tee-card small{font-size:10px}}
-/* Mobile hole overview refinement v3 */
-.hole-nav{grid-template-columns:minmax(64px,1fr) auto minmax(64px,1fr);gap:7px;margin:0 0 9px}
-.hole-title-group{display:flex;align-items:center;justify-content:center;gap:9px;min-width:0}
-.hole-nav h2{font-size:22px}
-.par{background:#174f43;color:#fff;border-radius:9px;padding:7px 10px;font-size:14px;font-weight:800;white-space:nowrap}
-.hole-nav-btn{padding:9px 6px;min-width:0;white-space:nowrap;font-size:15px}
-.hole-card{padding:12px}
-.tee-cards{gap:7px;margin:0 0 10px}
-.tee-card{min-height:56px;padding:10px 2px;display:flex;align-items:center;justify-content:center}
-.tee-card b{font-size:21px;line-height:1}
-.tee-card small{display:none}
-.mapwrap{margin:8px 0 10px;min-height:0;display:flex;align-items:center;justify-content:center;background:#f7f9f7}
-.mapwrap img{width:100%;height:auto;max-height: min(51svh, 470px);object-fit:contain;object-position:center}
-@media(max-width:430px){
-  .wrap{padding:10px}
-  #holeView{max-width:100%}
-  .hole-nav{gap:5px;margin-bottom:7px}
-  .hole-nav h2{font-size:20px}
-  .hole-title-group{gap:6px}
-  .par{font-size:13px;padding:6px 8px}
-  .hole-nav-btn{font-size:14px;padding:9px 5px}
-  .hole-card{padding:10px}
-  .tee-cards{gap:6px;margin-bottom:8px}
-  .tee-card{min-height:51px;border-radius:10px}
-  .tee-card b{font-size:20px}
-  .mapwrap{margin:6px 0 8px}
-  .mapwrap img{max-height:min(50svh, 430px);width:100%;object-fit:contain}
-}
 
-/* V3.1: prioritize full hole-map view; supporting text follows below */
-.mapwrap{margin:8px 0 12px;background:#fff;align-items:flex-start}
-.mapwrap img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
-#teePinNote,#par3Note,.hole-card>h3,.hole-card>h4,.hole-card>.desc{margin-top:18px}
-@media(max-width:430px){.mapwrap img{width:100%;height:auto;max-height:none;object-fit:contain}}
-
-/* V3.2: let the hole map occupy the remaining mobile viewport */
+/* Clean mobile hole layout: map owns the remaining viewport */
 @media(max-width:600px){
-  #holeView .hole-card{padding:10px}
-  #holeView .mapwrap{
+  .wrap{padding:10px}
+  #holeView{max-width:100%;margin:0}
+  .hole-nav{
+    display:grid;
+    grid-template-columns:minmax(64px,1fr) auto minmax(64px,1fr);
+    align-items:center;
+    gap:6px;
+    margin:0 0 8px;
+  }
+  .hole-nav h2{font-size:20px}
+  .hole-title-group{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0}
+  .par{background:#174f43;color:#fff;padding:6px 8px;font-size:13px;white-space:nowrap}
+  .hole-nav-btn{min-width:0;padding:9px 5px;font-size:14px;white-space:nowrap}
+  #holeView .hole-card{padding:10px;display:block}
+  #holeView .tee-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 8px}
+  #holeView .tee-card{min-height:50px;padding:8px 2px;display:flex;align-items:center;justify-content:center}
+  #holeView .tee-card b{font-size:20px;line-height:1}
+  #holeView .tee-card small{display:none}
+  #holeView #teeLegend{margin:6px 0}
+  #holeView #mapArea{
     width:100%;
-    height:clamp(380px,calc(100svh - 330px),900px);
-    min-height:380px;
+    height:var(--hole-map-height,60vh);
+    min-height:var(--hole-map-height,60vh);
     margin:6px 0 10px;
+    padding:0;
+    overflow:hidden;
     display:flex;
     align-items:center;
     justify-content:center;
-    overflow:hidden;
     background:#fff;
+    border-radius:12px;
   }
-  #holeView .mapwrap img{
+  #holeView #mapArea img{
     display:block;
     width:100%;
     height:100%;
-    max-height:none;
+    max-width:100%;
+    max-height:100%;
     object-fit:contain;
-    object-position:center top;
+    object-position:center center;
   }
-}
-
-/* V3.3: dynamically fill the visible space with the hole map */
-@media(max-width:600px){
-  #holeView .hole-card{display:flex;flex-direction:column}
-  #holeView #mapArea{
-    flex:0 0 auto;width:100%;height:var(--map-viewport-height,420px);
-    min-height:var(--map-viewport-height,420px);margin:6px 0 10px;padding:0;
-    overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff;
-  }
-  #holeView #mapArea img{
-    display:block;width:100%;height:100%;max-width:100%;max-height:100%;
-    object-fit:contain;object-position:center center;
-  }
-  #holeView #teePinNote,#holeView #par3Note,#holeView .hole-card h3,
-  #holeView .hole-card h4,#holeView .hole-card .desc,#holeView .hole-actions,
-  #holeView #holeProgress{flex-shrink:0}
+  #holeView #teePinNote,
+  #holeView #par3Note,
+  #holeView .hole-card h3,
+  #holeView .hole-card h4,
+  #holeView .hole-card .desc,
+  #holeView .hole-actions,
+  #holeView #holeProgress{margin-top:16px}
 }
