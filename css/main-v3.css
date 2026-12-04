@@ -33,3 +33,27 @@
 .mapwrap img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
 #teePinNote,#par3Note,.hole-card>h3,.hole-card>h4,.hole-card>.desc{margin-top:18px}
 @media(max-width:430px){.mapwrap img{width:100%;height:auto;max-height:none;object-fit:contain}}
+
+/* V3.2: let the hole map occupy the remaining mobile viewport */
+@media(max-width:600px){
+  #holeView .hole-card{padding:10px}
+  #holeView .mapwrap{
+    width:100%;
+    height:clamp(380px,calc(100svh - 330px),900px);
+    min-height:380px;
+    margin:6px 0 10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    background:#fff;
+  }
+  #holeView .mapwrap img{
+    display:block;
+    width:100%;
+    height:100%;
+    max-height:none;
+    object-fit:contain;
+    object-position:center top;
+  }
+}
