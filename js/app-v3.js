@@ -28,16 +28,7 @@ $('teePinNote').textContent=ki?(h.landing200?(()=>{const ti=c.teeNames.indexOf(s
 $('holeProgress').textContent='第 '+h.number+' / 18 洞';$('nextAfterScore').disabled=holeIndex===17;requestAnimationFrame(fitMapToViewport);
 }
 
-function fitMapToViewport(){
-  const area=$('mapArea');
-  if(!area || $('holeView').classList.contains('hidden')) return;
-  const viewportHeight=window.visualViewport ? window.visualViewport.height : document.documentElement.clientHeight;
-  const top=area.getBoundingClientRect().top;
-  const available=Math.max(300,Math.floor(viewportHeight-top-8));
-  area.style.setProperty('--hole-map-height',available+'px');
-  area.style.height=available+'px';
-  area.style.minHeight=available+'px';
-}
+function fitMapToViewport(){}
 
 function score(){return roundScores[hole().number]||{strokes:'',putts:'',note:''}}
 function renderScore(){const s=score();$('strokes').value=s.strokes??'';$('putts').value=s.putts??'';$('roundNote').value=s.note??'';$('scoreHoleLabel').textContent=courses[courseIndex].shortName+' · Hole '+String(hole().number).padStart(2,'0');$('scoreDialogTitle').textContent='第 '+String(hole().number).padStart(2,'0')+' 洞記分';totals()}
@@ -83,5 +74,4 @@ $('newRound').onclick=async()=>{if(!confirm('開始新球局？目前球局會�
 $('showScorecard').onclick=()=>{$('scorecard').classList.toggle('hidden');if(!$('scorecard').classList.contains('hidden'))renderScorecard()};
 init();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
-window.addEventListener('resize',()=>requestAnimationFrame(fitMapToViewport));
-if(window.visualViewport){window.visualViewport.addEventListener('resize',()=>requestAnimationFrame(fitMapToViewport));}
+
