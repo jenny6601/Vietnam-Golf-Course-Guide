@@ -207,3 +207,16 @@
 #homeView .holebtn.front-nine{background:#176b50;color:#fff;border-color:#176b50;}
 #homeView .holebtn.back-nine{background:#205fba;color:#fff;border-color:#205fba;}
 #homeView .holebtn.front-nine:active,#homeView .holebtn.back-nine:active{filter:brightness(.9);}
+
+
+/* V44: remove per-hole explanatory notes and improve reading size */
+#holeView #teePinNote,
+#holeView #par3Note{display:none !important;}
+#holeView .hole-card .desc{font-size:18px;line-height:1.85;}
+#holeView .hole-card h3{font-size:23px;line-height:1.45;}
+#holeView .hole-card h4{font-size:21px;line-height:1.45;}
+@media(max-width:600px){
+  #holeView .hole-card .desc{font-size:18px;line-height:1.9;}
+  #holeView .hole-card h3{font-size:23px;}
+  #holeView .hole-card h4{font-size:21px;}
+}
