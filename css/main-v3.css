@@ -269,3 +269,14 @@
 #holeView .hole-nav h2{font-size:24px;font-weight:900;letter-spacing:-.4px;color:#103d35;text-align:center;}
 #holeView .hole-nav .par{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:6px 10px;border-radius:9px;background:#103d35;color:#fff;font-size:17px;font-weight:850;white-space:nowrap;}
 @media(max-width:390px){#holeView .hole-nav{gap:6px;}#holeView .hole-nav-btn{min-height:58px;font-size:18px;padding:8px 4px;gap:4px;}#holeView .hole-title-group{min-width:124px;gap:5px;padding:6px 7px;}#holeView .hole-nav h2{font-size:21px;}#holeView .hole-nav .par{font-size:15px;min-height:34px;padding:5px 7px;}}
+
+
+/* V49: three horizontal cells; wide green center, compact blue/purple sides */
+#holeView .hole-nav{display:grid;grid-template-columns:minmax(0,0.78fr) minmax(0,1.65fr) minmax(0,0.78fr);gap:8px;align-items:stretch;}
+#holeView .hole-nav-btn{min-width:0;width:100%;min-height:62px;padding:8px 5px;display:flex;align-items:center;justify-content:center;gap:4px;border:0;border-radius:12px;color:#fff;font-size:18px;font-weight:850;white-space:nowrap;}
+#holeView #prevHole{background:#2468a8;}
+#holeView #nextHole{background:#7136a8;justify-self:stretch;}
+#holeView .hole-title-group{min-width:0;width:100%;min-height:62px;padding:7px 8px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:9px;background:#176b50;border:0;border-radius:12px;color:#fff;white-space:nowrap;}
+#holeView .hole-nav h2{margin:0;color:#fff;font-size:23px;font-weight:900;letter-spacing:0;white-space:nowrap;}
+#holeView .hole-nav .par{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 9px;background:#fff;color:#176b50;border-radius:8px;font-size:17px;font-weight:900;white-space:nowrap;}
+@media(max-width:390px){#holeView .hole-nav{grid-template-columns:minmax(0,0.76fr) minmax(0,1.7fr) minmax(0,0.76fr);gap:6px;}#holeView .hole-nav-btn{min-height:58px;font-size:16px;padding:7px 3px;gap:2px;}#holeView .hole-title-group{min-height:58px;padding:6px 4px;gap:5px;}#holeView .hole-nav h2{font-size:20px;}#holeView .hole-nav .par{min-height:32px;padding:4px 6px;font-size:14px;}}
