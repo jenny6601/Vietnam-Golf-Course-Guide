@@ -291,3 +291,14 @@
   #holeView .hole-nav h2{font-size:24px;}
   #holeView .hole-nav .par{font-size:17px;min-height:36px;padding:5px 8px;}
 }
+
+
+/* V51: larger, heavier navigation arrows */
+#holeView .hole-nav-btn{font-size:22px;}
+#holeView .hole-nav-btn .nav-arrow,
+#holeView .hole-nav-btn .arrow,
+#holeView .hole-nav-btn svg{font-size:30px;font-weight:950;stroke-width:3.5;}
+#holeView #prevHole,#holeView #nextHole{font-weight:950;}
+#holeView #prevHole::first-letter,
+#holeView #nextHole::first-letter{font-size:30px;font-weight:950;}
+@media(max-width:390px){#holeView .hole-nav-btn .nav-arrow,#holeView .hole-nav-btn .arrow,#holeView .hole-nav-btn svg{font-size:27px;stroke-width:3.5;}}
