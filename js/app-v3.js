@@ -11,7 +11,7 @@ function renderCourse(){const c=courses[courseIndex];$('courseName').textContent
 function renderHoleGrid(){const mode=$('half').value,hs=courses[courseIndex].holes.filter(h=>mode==='all'||(mode==='front'?h.number<=9:h.number>=10));$('holeGrid').innerHTML=hs.map(h=>'<button class="holebtn" data-h="'+(h.number-1)+'">'+h.number+'</button>').join('');document.querySelectorAll('.holebtn').forEach(b=>b.onclick=()=>openHole(+b.dataset.h))}
 function showHome(){$('homeView').classList.remove('hidden');$('holeView').classList.add('hidden')}
 function showHole(){$('homeView').classList.add('hidden');$('holeView').classList.remove('hidden');window.scrollTo({top:0,behavior:'instant'})}
-async function openHole(index){const enteringFromHome=$('homeView').classList.contains('hidden')===false;if(enteringFromHome)history.pushState({hggView:'hole'},'',location.href);holeIndex=Math.max(0,Math.min(17,index));renderHole();showHole();await saveRound()}
+async function openHole(index){if(!$('holeView').classList.contains('hidden')){history.replaceState({hggView:'hole'},'',location.href)}else{history.pushState({hggView:'hole'},'',location.href)}holeIndex=Math.max(0,Math.min(17,index));renderHole();showHole();await saveRound()}
 function teeClass(name){const n=String(name).toLowerCase();return n.includes('gold')?'tee-gold':n.includes('blue')?'tee-blue':n.includes('white')?'tee-white':'tee-red'}
 function renderTeeCards(){const c=courses[courseIndex],h=hole();$('teeCards').innerHTML=(c.teeNames||['Gold','Blue','White','Red']).map((name,i)=>{const yd=h.yardages?.[i];return '<button type="button" class="tee-card '+teeClass(name)+' '+(selectedTee===name?'selected':'')+'" data-tee="'+name+'" aria-label="'+name+' Tee '+(yd??'未確認')+' yards"><b>'+(yd??'—')+'</b></button>'}).join('');document.querySelectorAll('.tee-card').forEach(b=>b.onclick=async()=>{selectedTee=b.dataset.tee;renderHole();await saveRound()})}
 function renderHole(){const h=hole(),c=courses[courseIndex];$('holeTitle').textContent='Hole '+String(h.number).padStart(2,'0');$('prevHoleNum').textContent=String(h.number===1?18:h.number-1).padStart(2,'0');$('nextHoleNum').textContent=String(h.number===18?1:h.number+1).padStart(2,'0');$('prevHole').disabled=holeIndex===0;$('nextHole').disabled=holeIndex===17;$('holePar').textContent='Par '+(h.par??'—');renderTeeCards();$('description').textContent=h.description||'逐洞攻略待補。';$('tip').textContent=h.tip||'依當日旗位、現場碼數與個人擊球距離調整。';
@@ -75,6 +75,7 @@ window.addEventListener('popstate',async()=>{
     renderHoleGrid();
     showHome();
     window.scrollTo({top:0,behavior:'instant'});
+    return;
   }
 });
 $('half').onchange=renderHoleGrid;
