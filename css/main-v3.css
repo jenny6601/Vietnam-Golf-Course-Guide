@@ -302,3 +302,10 @@
 #holeView #prevHole::first-letter,
 #holeView #nextHole::first-letter{font-size:30px;font-weight:950;}
 @media(max-width:390px){#holeView .hole-nav-btn .nav-arrow,#holeView .hole-nav-btn .arrow,#holeView .hole-nav-btn svg{font-size:27px;stroke-width:3.5;}}
+
+
+/* V52: dedicated arrow elements with explicit size and weight */
+#holeView .hole-nav-btn .nav-arrow{display:inline-block;font-family:Arial,sans-serif;font-size:38px;font-weight:900;line-height:.85;-webkit-text-stroke:1.4px currentColor;transform:scaleX(1.08);}
+#holeView #prevHole .nav-arrow{margin-right:2px;}
+#holeView #nextHole .nav-arrow{margin-left:2px;}
+@media(max-width:390px){#holeView .hole-nav-btn .nav-arrow{font-size:34px;-webkit-text-stroke:1.3px currentColor;}}
