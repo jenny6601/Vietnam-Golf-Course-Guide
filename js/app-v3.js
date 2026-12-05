@@ -17,7 +17,7 @@ function renderTeeCards(){const c=courses[courseIndex],h=hole();$('teeCards').in
 function renderHole(){const h=hole(),c=courses[courseIndex];$('holeTitle').textContent='Hole '+String(h.number).padStart(2,'0');$('prevHoleNum').textContent=String(h.number===1?18:h.number-1).padStart(2,'0');$('nextHoleNum').textContent=String(h.number===18?1:h.number+1).padStart(2,'0');$('prevHole').disabled=holeIndex===0;$('nextHole').disabled=holeIndex===17;$('holePar').textContent='Par '+(h.par??'—');renderTeeCards();$('description').textContent=h.description||'逐洞攻略待補。';$('tip').textContent=h.tip||'依當日旗位、現場碼數與個人擊球距離調整。';
 const teeTarget=h.landing200?.teeTargets?.[selectedTee];
 $('mapArea').innerHTML = h.image
-  ? '<div class="map-course-banner">' + c.name + '</div><img id="courseImage" src="' + h.image + '" alt="' + c.name + ' Hole ' + h.number + '" loading="lazy">' +
+  ? '<img id="courseImage" src="' + h.image + '" alt="' + c.name + ' Hole ' + h.number + '" loading="lazy">' +
       (teeTarget?.status === 'calibrated'
         ? '<div class="map-overlay"><div class="landing-pin" style="left:' + teeTarget.xPercent + '%;top:' + teeTarget.yPercent + '%"><b>' + teeTarget.distanceYd + '</b><small>YD</small></div></div>'
         : '')
