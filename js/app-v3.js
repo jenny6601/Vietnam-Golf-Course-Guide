@@ -1,11 +1,11 @@
 const COURSE_FILES=['./data/legend-hill.json','./data/van-tri.json','./data/kings-island.json'];
 const $=id=>document.getElementById(id);
-let courses=[],courseIndex=2,holeIndex=0,roundId=null,db,selectedTee='Gold',roundScores={};
+let courses=[],courseIndex=0,holeIndex=0,roundId=null,db,selectedTee='White',roundScores={};
 function openDB(){return new Promise((resolve,reject)=>{const q=indexedDB.open('vietnam-golf-guide',1);q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains('rounds'))q.result.createObjectStore('rounds',{keyPath:'id'});};q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)})}
 function store(mode,fn){return new Promise((resolve,reject)=>{const t=db.transaction('rounds',mode),r=fn(t.objectStore('rounds'));t.oncomplete=()=>resolve(r?.result);t.onerror=()=>reject(t.error)})}
 const hole=()=>courses[courseIndex].holes[holeIndex];
 async function saveRound(){if(!db||!courses.length)return;roundId=roundId||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());const row={id:roundId,courseId:courses[courseIndex].id,courseName:courses[courseIndex].name,tee:selectedTee,updatedAt:new Date().toISOString(),scores:roundScores};await store('readwrite',s=>s.put(row))}
-async function loadRound(){const rows=await store('readonly',s=>s.getAll());const old=rows.filter(x=>x.courseId===courses[courseIndex].id).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];roundId=old?.id||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());roundScores=old?.scores||{};selectedTee=(courses[courseIndex].teeNames||[]).includes(old?.tee)?old.tee:(courses[courseIndex].teeNames||['Gold'])[0];}
+async function loadRound(){const rows=await store('readonly',s=>s.getAll());const old=rows.filter(x=>x.courseId===courses[courseIndex].id).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];roundId=old?.id||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());roundScores=old?.scores||{};selectedTee=(courses[courseIndex].teeNames||[]).includes('White')?'White':(courses[courseIndex].teeNames||['Gold'])[0];}
 function renderTabs(){$('courseTabs').innerHTML=courses.map((c,i)=>'<button class="tab '+(i===courseIndex?'active':'')+'" data-i="'+i+'">'+c.shortName+'</button>').join('');document.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{await saveRound();courseIndex=+b.dataset.i;holeIndex=0;renderTabs();await loadRound();renderCourse();showHome()})}
 function renderCourse(){const c=courses[courseIndex];$('courseName').textContent=c.name;$('courseMeta').textContent=c.location+' · '+(c.parTotal?'Par '+c.parTotal:'18 holes');$('officialLink').href=c.officialUrl;const covers={'legend-hill':'./images/course-covers/legend-hill.webp','van-tri':'./images/course-covers/van-tri.webp','kings-island':'./images/course-covers/kings-island.webp'};const cover=covers[c.id]||covers['kings-island'];$('courseCoverImage').src=cover;$('courseCoverImage').alt=c.name+' 球場景觀';renderHoleGrid()}
 function renderHoleGrid(){const mode=$('half').value,hs=courses[courseIndex].holes.filter(h=>mode==='all'||(mode==='front'?h.number<=9:h.number>=10));$('holeGrid').innerHTML=hs.map(h=>'<button class="holebtn" data-h="'+(h.number-1)+'">'+h.number+'</button>').join('');document.querySelectorAll('.holebtn').forEach(b=>b.onclick=()=>openHole(+b.dataset.h))}
@@ -57,7 +57,7 @@ async function init(){
       console.warn('本機記分儲存不可用，球場瀏覽仍可使用。', storageError);
       roundId = 'temporary-' + Date.now();
       roundScores = {};
-      selectedTee = (courses[courseIndex].teeNames || ['Gold'])[0];
+      selectedTee = (courses[courseIndex].teeNames || []).includes('White') ? 'White' : (courses[courseIndex].teeNames || ['Gold'])[0];
       $('courseMeta').textContent += ' · 本機記分暫不可用';
     }
   } catch (e) {
