@@ -226,3 +226,17 @@
 #holeView .guide-heading-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 8px;}
 #holeView .guide-heading-row h3{margin:0;flex:1;}
 #holeView .guide-heading-row .home-action{flex:0 0 auto;min-width:142px;min-height:48px;padding:9px 12px;font-size:16px;white-space:nowrap;}
+
+
+/* V46: prominent purple return-to-hole-selection button */
+#holeView .guide-heading-row .home-action{
+  background:#7136a8;
+  color:#fff;
+  border:1px solid #7136a8;
+  font-size:20px;
+  font-weight:850;
+  min-height:54px;
+  padding:10px 16px;
+  border-radius:12px;
+}
+#holeView .guide-heading-row .home-action:active{background:#5c288f;border-color:#5c288f;}
