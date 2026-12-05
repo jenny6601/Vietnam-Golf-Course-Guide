@@ -218,3 +218,9 @@
   border-radius:10px 10px 0 0;
 }
 #holeView #mapArea img{border-radius:0 0 10px 10px;}
+
+
+/* Front nine green; back nine blue */
+#homeView .holebtn.front-nine{background:#176b50;color:#fff;border-color:#176b50;}
+#homeView .holebtn.back-nine{background:#205fba;color:#fff;border-color:#205fba;}
+#homeView .holebtn.front-nine:active,#homeView .holebtn.back-nine:active{filter:brightness(.9);}
