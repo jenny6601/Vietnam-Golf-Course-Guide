@@ -240,3 +240,20 @@
   border-radius:12px;
 }
 #holeView .guide-heading-row .home-action:active{background:#5c288f;border-color:#5c288f;}
+
+
+/* V47: orange next-hole button and larger score button text */
+#holeView #nextAfterScore{
+  background:#e87924;
+  color:#fff;
+  border-color:#e87924;
+  font-size:20px;
+  font-weight:850;
+  min-height:54px;
+}
+#holeView #nextAfterScore:active{background:#c96316;border-color:#c96316;}
+#holeView #openScore{
+  font-size:21px;
+  font-weight:850;
+  min-height:54px;
+}
