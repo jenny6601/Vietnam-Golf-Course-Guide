@@ -257,3 +257,15 @@
   font-weight:850;
   min-height:54px;
 }
+
+
+/* V48: redesigned hole navigation controls */
+#holeView .hole-nav{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:stretch;margin:4px 0 14px;}
+#holeView .hole-nav-btn{width:100%;min-width:0;min-height:64px;padding:10px 8px;display:flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:14px;color:#fff;font-size:21px;line-height:1.1;font-weight:850;box-shadow:0 3px 8px #17352d20;white-space:nowrap;}
+#holeView #prevHole{background:#2468a8;}
+#holeView #nextHole{background:#e87924;justify-self:stretch;}
+#holeView .hole-nav-btn:disabled{opacity:.42;}
+#holeView .hole-title-group{min-width:136px;display:flex;align-items:center;justify-content:center;gap:7px;padding:7px 10px;background:#edf4f0;border:1px solid #d8e6de;border-radius:14px;}
+#holeView .hole-nav h2{font-size:24px;font-weight:900;letter-spacing:-.4px;color:#103d35;text-align:center;}
+#holeView .hole-nav .par{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:6px 10px;border-radius:9px;background:#103d35;color:#fff;font-size:17px;font-weight:850;white-space:nowrap;}
+@media(max-width:390px){#holeView .hole-nav{gap:6px;}#holeView .hole-nav-btn{min-height:58px;font-size:18px;padding:8px 4px;gap:4px;}#holeView .hole-title-group{min-width:124px;gap:5px;padding:6px 7px;}#holeView .hole-nav h2{font-size:21px;}#holeView .hole-nav .par{font-size:15px;min-height:34px;padding:5px 7px;}}
