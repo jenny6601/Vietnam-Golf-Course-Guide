@@ -309,3 +309,21 @@
 #holeView #prevHole .nav-arrow{margin-right:2px;}
 #holeView #nextHole .nav-arrow{margin-left:2px;}
 @media(max-width:390px){#holeView .hole-nav-btn .nav-arrow{font-size:34px;-webkit-text-stroke:1.3px currentColor;}}
+
+
+/* V53: enlarge Par badge for clearer distinction */
+#holeView .hole-title-group .par{
+  min-height:46px;
+  padding:8px 15px;
+  font-size:22px;
+  font-weight:950;
+  border-radius:10px;
+  line-height:1.1;
+}
+@media(max-width:390px){
+  #holeView .hole-title-group .par{
+    min-height:42px;
+    padding:7px 12px;
+    font-size:19px;
+  }
+}
