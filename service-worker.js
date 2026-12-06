@@ -39,7 +39,7 @@ self.addEventListener('fetch',event=>{
     }));
     return;
   }
-  const refreshFirst=/\\/(data\\/(legend-hill|van-tri|kings-island)\\.json|css\\/main-v3\\.css|js\\/app-v3\\.js)$/.test(url.pathname);
+  const refreshFirst=/\/(data\/(legend-hill|van-tri|kings-island)\.json|css\/main-v3\.css|js\/app-v3\.js)$/.test(url.pathname);
   if(refreshFirst){
     event.respondWith((async()=>{
       const cached=await caches.match(event.request);
