@@ -1,7 +1,9 @@
-const CACHE='hanoi-golf-guide-v35';
+const CACHE='vietnam-golf-guide-v36';
 const CORE=[
   './','./index.html','./manifest.json','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
+  './icons/golf-guide-192.svg','./icons/golf-guide-512.svg',
+  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp',
   ...Array.from({length:18},(_,i)=>'./images/legend-hill/hole-'+String(i+1).padStart(2,'0')+'.webp'),
   ...Array.from({length:18},(_,i)=>'./images/van-tri/hole-'+String(i+1).padStart(2,'0')+'.webp'),
   ...Array.from({length:18},(_,i)=>'./images/kings-island/hole-'+String(i+1).padStart(2,'0')+'.webp')
@@ -24,7 +26,7 @@ self.addEventListener('fetch',event=>{
     event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{
       if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
       return response;
-    }).catch(()=>caches.match(event.request).then(cached=>cached||Response.error())));
+    }).catch(()=>caches.match(event.request).then(cached=>cached||(event.request.mode==='navigate'?caches.match('./index.html'):null)||Response.error())));
     return;
   }
   event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{
