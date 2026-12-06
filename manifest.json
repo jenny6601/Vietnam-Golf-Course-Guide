@@ -9,7 +9,17 @@
   "theme_color": "#103d35",
   "description": "越南三座高爾夫球場 54 洞攻略、球道圖與記分工具；支援離線使用。",
   "icons": [
-    {"src":"./icons/golf-guide-192.svg?v=2","sizes":"192x192","type":"image/svg+xml","purpose":"any"},
-    {"src":"./icons/golf-guide-512.svg?v=2","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}
+    {
+      "src": "./icons/golf-guide-192.svg?v=3",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/golf-guide-512.svg?v=3",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
