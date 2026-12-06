@@ -4,14 +4,33 @@ let courses=[],courseIndex=0,holeIndex=0,roundId=null,db,selectedTee='White',rou
 function openDB(){return new Promise((resolve,reject)=>{const q=indexedDB.open('vietnam-golf-guide',1);q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains('rounds'))q.result.createObjectStore('rounds',{keyPath:'id'});};q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)})}
 function store(mode,fn){return new Promise((resolve,reject)=>{const t=db.transaction('rounds',mode),r=fn(t.objectStore('rounds'));t.oncomplete=()=>resolve(r?.result);t.onerror=()=>reject(t.error)})}
 const hole=()=>courses[courseIndex].holes[holeIndex];
+let preloadCourseId=null;
+async function preloadCourseImages(course){
+  if(!course||preloadCourseId===course.id)return;
+  preloadCourseId=course.id;
+  const urls=(course.holes||[]).map(h=>h.image).filter(Boolean);
+  let cursor=0;
+  const worker=async()=>{
+    while(cursor<urls.length){
+      const url=urls[cursor++];
+      try{const absolute=new URL(url,document.baseURI).href;const cached=await caches.match(absolute);if(!cached)await fetch(absolute,{cache:'reload'});}
+      catch(error){console.warn('球道圖背景下載未完成：',url,error);}
+    }
+  };
+  await Promise.all(Array.from({length:2},worker));
+}
+function preloadNextHoleImage(){
+  const next=courses[courseIndex]?.holes?.[holeIndex+1];
+  if(next?.image)fetch(new URL(next.image,document.baseURI).href).catch(()=>{});
+}
 async function saveRound(){if(!db||!courses.length)return;roundId=roundId||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());const row={id:roundId,courseId:courses[courseIndex].id,courseName:courses[courseIndex].name,tee:selectedTee,updatedAt:new Date().toISOString(),scores:roundScores};await store('readwrite',s=>s.put(row))}
 async function loadRound(){const rows=await store('readonly',s=>s.getAll());const old=rows.filter(x=>x.courseId===courses[courseIndex].id).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];roundId=old?.id||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());roundScores=old?.scores||{};selectedTee=(courses[courseIndex].teeNames||[]).includes('White')?'White':(courses[courseIndex].teeNames||['Gold'])[0];}
-function renderTabs(){$('courseTabs').innerHTML=courses.map((c,i)=>'<button class="tab '+(i===courseIndex?'active':'')+'" data-i="'+i+'">'+c.shortName+'</button>').join('');document.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{await saveRound();courseIndex=+b.dataset.i;holeIndex=0;renderTabs();await loadRound();renderCourse();showHome()})}
+function renderTabs(){$('courseTabs').innerHTML=courses.map((c,i)=>'<button class="tab '+(i===courseIndex?'active':'')+'" data-i="'+i+'">'+c.shortName+'</button>').join('');document.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{await saveRound();courseIndex=+b.dataset.i;holeIndex=0;renderTabs();await loadRound();renderCourse();showHome();preloadCourseImages(courses[courseIndex])})}
 function renderCourse(){const c=courses[courseIndex];const covers={'legend-hill':'./images/course-covers/legend-hill.webp','van-tri':'./images/course-covers/van-tri.webp','kings-island':'./images/course-covers/kings-island.webp'};const cover=covers[c.id]||covers['kings-island'];$('courseCoverImage').src=cover;$('courseCoverImage').alt=c.name+' 球場景觀';renderHoleGrid()}
 function renderHoleGrid(){const mode=$('half').value,hs=courses[courseIndex].holes.filter(h=>mode==='all'||(mode==='front'?h.number<=9:h.number>=10));$('holeGrid').innerHTML=hs.map(h=>'<button class="holebtn '+(h.number<=9?'front-nine':'back-nine')+'" data-h="'+(h.number-1)+'">'+h.number+'</button>').join('');document.querySelectorAll('.holebtn').forEach(b=>b.onclick=()=>openHole(+b.dataset.h))}
 function showHome(){document.body.classList.add('home-screen');$('appCourseTitle').textContent='⛳ 河內3球場攻略';$('homeView').classList.remove('hidden');$('holeView').classList.add('hidden')}
 function showHole(){document.body.classList.remove('home-screen');$('appCourseTitle').textContent='⛳ '+courses[courseIndex].name;$('homeView').classList.add('hidden');$('holeView').classList.remove('hidden');window.scrollTo({top:0,behavior:'instant'})}
-async function openHole(index){if(!$('holeView').classList.contains('hidden')){history.replaceState({hggView:'hole'},'',location.href)}else{history.pushState({hggView:'hole'},'',location.href)}holeIndex=Math.max(0,Math.min(17,index));renderHole();showHole();await saveRound()}
+async function openHole(index){if(!$('holeView').classList.contains('hidden')){history.replaceState({hggView:'hole'},'',location.href)}else{history.pushState({hggView:'hole'},'',location.href)}holeIndex=Math.max(0,Math.min(17,index));renderHole();showHole();preloadNextHoleImage();await saveRound()}
 function teeClass(name){const n=String(name).toLowerCase();return n.includes('gold')?'tee-gold':n.includes('blue')?'tee-blue':n.includes('white')?'tee-white':'tee-red'}
 function renderTeeCards(){const c=courses[courseIndex],h=hole();$('teeCards').innerHTML=(c.teeNames||['Gold','Blue','White','Red']).map((name,i)=>{const yd=h.yardages?.[i];return '<button type="button" class="tee-card '+teeClass(name)+' '+(selectedTee===name?'selected':'')+'" data-tee="'+name+'" aria-label="'+name+' Tee '+(yd??'未確認')+' yards"><b>'+(yd??'—')+'</b></button>'}).join('');document.querySelectorAll('.tee-card').forEach(b=>b.onclick=async()=>{selectedTee=b.dataset.tee;renderHole();await saveRound()})}
 function renderHole(){const h=hole(),c=courses[courseIndex];$('holeTitle').textContent='Hole '+String(h.number).padStart(2,'0');$('prevHoleNum').textContent=String(h.number===1?18:h.number-1).padStart(2,'0');$('nextHoleNum').textContent=String(h.number===18?1:h.number+1).padStart(2,'0');$('prevHole').disabled=holeIndex===0;$('nextHole').disabled=holeIndex===17;$('holePar').textContent='Par '+(h.par??'—');renderTeeCards();const esc=s=>String(s||'').replace(/[&<>]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[ch]));if(c.id==='legend-hill'&&h.commonStrategy){$('description').innerHTML=[['共同球道攻略',h.commonStrategy],['Legends 果嶺',h.legendsStrategy],['Masters 果嶺',h.mastersStrategy]].map(([title,body])=>'<span class=\"strategy-part\"><strong>'+title+'</strong><br>'+esc(body)+'</span>').join('');}else{$('description').textContent=h.description||'逐洞攻略待補。';}$('tip').textContent=h.coachTip||h.tip||'依當日旗位、現場碼數與個人擊球距離調整。';
@@ -50,6 +69,7 @@ async function init(){
     renderTabs();
     renderCourse();
     showHome();
+    preloadCourseImages(courses[courseIndex]);
     try {
       db = await openDB();
       await loadRound();
