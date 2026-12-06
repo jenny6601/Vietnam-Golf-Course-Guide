@@ -1,13 +1,13 @@
 {
-  "name": "Vietnam Golf Course Guide",
-  "short_name": "Golf Guide",
+  "name": "河內高爾夫攻略",
+  "short_name": "河內攻略",
   "lang": "zh-Hant",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6f4",
   "theme_color": "#103d35",
-  "description": "越南三座高爾夫球場 54 洞攻略、球道圖與記分工具；支援離線使用。",
+  "description": "河內三座高爾夫球場 54 洞攻略與離線記分工具",
   "icons": [
     {
       "src": "./icons/golf-guide-192.svg",
