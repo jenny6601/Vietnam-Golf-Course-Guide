@@ -343,3 +343,9 @@
 #holeView .return-home-row{display:flex;justify-content:flex-end;width:100%;margin:14px 0 10px;padding:0;}
 #holeView .return-home-row .home-action{display:inline-flex!important;align-items:center;justify-content:center;visibility:visible!important;opacity:1!important;background:#7136a8!important;color:#fff!important;border:2px solid #7136a8!important;border-radius:12px;min-height:56px;padding:12px 20px;font-size:19px;font-weight:900;line-height:1.2;box-shadow:0 3px 9px #17352d25;}
 #holeView .return-home-row .home-action:active{background:#5c288f!important;}
+
+
+/* Return-to-selection control: visible immediately below hole navigation, before tee cards and map */
+#holeView .top-return{display:flex;justify-content:stretch;width:100%;margin:0 0 10px;padding:0;}
+#holeView .top-return .home-action{display:flex!important;width:100%;min-height:54px;align-items:center;justify-content:center;background:#7136a8!important;color:#fff!important;border:2px solid #7136a8!important;border-radius:12px;padding:12px 16px;font-size:18px;font-weight:900;line-height:1.2;box-shadow:0 3px 9px #17352d25;}
+#holeView .top-return .home-action:active{background:#5c288f!important;border-color:#5c288f!important;}
