@@ -377,3 +377,14 @@ body.home-screen header h1{width:100%;text-align:center;font-size:32px;font-weig
 #holeView .detail-section.supplemental{background:#fff7e8;border-color:#ead8a6}
 #holeView .detail-section.supplemental h4{color:#9a5a12}
 @media(max-width:390px){#holeView .quick-line{grid-template-columns:96px minmax(0,1fr);font-size:14px;padding:9px}#holeView .detail-toggle{font-size:18px}}
+
+/* V65: readable segmented strategy detail */
+#holeView .detail-guide{display:grid;gap:10px;padding:2px 0 10px}
+#holeView .strategy-detail-block{padding:13px 14px;border:1px solid #d7e3dc;border-radius:12px;background:#f7faf8}
+#holeView .strategy-detail-block h4{margin:0 0 7px;color:#145343;font-size:17px;font-weight:900;line-height:1.45}
+#holeView .strategy-detail-block p{margin:0;font-size:16px;line-height:1.75;color:#20342e;white-space:pre-line}
+#holeView .strategy-detail-block.attack-block{margin-top:8px;background:#f0f5f2}
+#holeView .strategy-detail-block.attack-block h4{font-size:16px;color:#205fba}
+#holeView .strategy-detail-block.coach-block{background:#fff7e8;border-color:#ead8a6}
+#holeView .strategy-detail-block.coach-block h4{color:#9a5a12}
+@media(max-width:390px){#holeView .strategy-detail-block{padding:11px 12px}#holeView .strategy-detail-block p{font-size:15px;line-height:1.7}}
