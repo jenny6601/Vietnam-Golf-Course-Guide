@@ -28,13 +28,28 @@ self.addEventListener('fetch',event=>{
     }).catch(()=>caches.match(event.request).then(cached=>cached||Response.error())));
     return;
   }
-  const refreshFirst=event.request.mode==='navigate'
-    || /\/(data\/(legend-hill|van-tri|kings-island)\.json|css\/main-v3\.css|js\/app-v3\.js)$/.test(url.pathname);
+  const isNavigation=event.request.mode==='navigate';
+  if(isNavigation){
+    event.respondWith(caches.match(event.request).then(cached=>cached||caches.match('./index.html')).then(cached=>{
+      const network=fetch(event.request).then(response=>{
+        if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
+        return response;
+      }).catch(()=>cached||Response.error());
+      return cached||network;
+    }));
+    return;
+  }
+  const refreshFirst=/\\/(data\\/(legend-hill|van-tri|kings-island)\\.json|css\\/main-v3\\.css|js\\/app-v3\\.js)$/.test(url.pathname);
   if(refreshFirst){
-    event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{
-      if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
-      return response;
-    }).catch(()=>caches.match(event.request).then(cached=>cached||(event.request.mode==='navigate'?caches.match('./index.html'):null)||Response.error())));
+    event.respondWith((async()=>{
+      const cached=await caches.match(event.request);
+      const network=fetch(event.request,{cache:'no-store'}).then(response=>{
+        if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
+        return response;
+      });
+      try{return await Promise.race([network,new Promise((_,reject)=>setTimeout(()=>reject(new Error('network timeout')),3000))]);}
+      catch(error){return cached||Response.error();}
+    })());
     return;
   }
   event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{
