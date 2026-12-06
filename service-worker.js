@@ -1,12 +1,9 @@
-const CACHE='vietnam-golf-guide-v44';
+const CACHE='vietnam-golf-guide-v45';
 const CORE=[
   './','./index.html','./manifest.json','./hanoi-icon.svg','./hanoi-192.jpg','./hanoi-512.svg','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
   './icons/golf-guide-192.svg','./icons/golf-guide-512.svg',
-  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp',
-  ...Array.from({length:18},(_,i)=>'./images/legend-hill/hole-'+String(i+1).padStart(2,'0')+'.webp'),
-  ...Array.from({length:18},(_,i)=>'./images/van-tri/hole-'+String(i+1).padStart(2,'0')+'.webp'),
-  ...Array.from({length:18},(_,i)=>'./images/kings-island/hole-'+String(i+1).padStart(2,'0')+'.webp')
+  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp'
 ];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
