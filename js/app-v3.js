@@ -47,7 +47,7 @@ $('teePinNote').textContent=ki?(h.landing200?(()=>{const ti=c.teeNames.indexOf(s
 $('holeProgress').textContent='第 '+h.number+' / 18 洞';$('nextAfterScore').disabled=holeIndex===17;requestAnimationFrame(fitMapToViewport);
 }
 
-$('detailToggle').addEventListener('click',()=>{const expanded=$('detailGuide').classList.toggle('hidden');$('detailToggle').setAttribute('aria-expanded',String(expanded));$('detailToggle').textContent=expanded?'📖 收合詳細攻略':'📖 開啟詳細攻略';});
+$('detailToggle').addEventListener('click',()=>{const isOpen=!$('detailGuide').classList.toggle('hidden');$('detailToggle').setAttribute('aria-expanded',String(isOpen));$('detailToggle').textContent=isOpen?'📖 收合詳細攻略':'📖 開啟詳細攻略';});
 function fitMapToViewport(){}
 
 function score(){return roundScores[hole().number]||{strokes:'',putts:'',note:''}}
