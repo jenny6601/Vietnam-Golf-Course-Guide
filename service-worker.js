@@ -1,4 +1,4 @@
-const CACHE='vietnam-golf-guide-v39';
+const CACHE='vietnam-golf-guide-v42';
 const CORE=[
   './','./index.html','./manifest.json','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
@@ -21,7 +21,7 @@ self.addEventListener('fetch',event=>{
   const url=new URL(event.request.url);
   if(url.origin!==location.origin)return;
   const refreshFirst=event.request.mode==='navigate'
-    || /\/(data\/(legend-hill|van-tri|kings-island)\.json|js\/app-v3\.js|images\/(legend-hill|van-tri|kings-island)\/hole-\d+\.webp)$/.test(url.pathname);
+    || /\/(data\/(legend-hill|van-tri|kings-island)\.json|css\/main-v3\.css|js\/app-v3\.js|images\/(legend-hill|van-tri|kings-island)\/hole-\d+\.webp)$/.test(url.pathname);
   if(refreshFirst){
     event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{
       if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
