@@ -7,7 +7,7 @@ const hole=()=>courses[courseIndex].holes[holeIndex];
 async function saveRound(){if(!db||!courses.length)return;roundId=roundId||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());const row={id:roundId,courseId:courses[courseIndex].id,courseName:courses[courseIndex].name,tee:selectedTee,updatedAt:new Date().toISOString(),scores:roundScores};await store('readwrite',s=>s.put(row))}
 async function loadRound(){const rows=await store('readonly',s=>s.getAll());const old=rows.filter(x=>x.courseId===courses[courseIndex].id).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))[0];roundId=old?.id||(crypto.randomUUID?crypto.randomUUID():'round-'+Date.now());roundScores=old?.scores||{};selectedTee=(courses[courseIndex].teeNames||[]).includes('White')?'White':(courses[courseIndex].teeNames||['Gold'])[0];}
 function renderTabs(){$('courseTabs').innerHTML=courses.map((c,i)=>'<button class="tab '+(i===courseIndex?'active':'')+'" data-i="'+i+'">'+c.shortName+'</button>').join('');document.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{await saveRound();courseIndex=+b.dataset.i;holeIndex=0;renderTabs();await loadRound();renderCourse();showHome()})}
-function renderCourse(){const c=courses[courseIndex];$('courseName').textContent='⛳ '+c.name;const covers={'legend-hill':'./images/course-covers/legend-hill.webp','van-tri':'./images/course-covers/van-tri.webp','kings-island':'./images/course-covers/kings-island.webp'};const cover=covers[c.id]||covers['kings-island'];$('courseCoverImage').src=cover;$('courseCoverImage').alt=c.name+' 球場景觀';renderHoleGrid()}
+function renderCourse(){const c=courses[courseIndex];$('appCourseTitle').textContent='⛳ '+c.name;const covers={'legend-hill':'./images/course-covers/legend-hill.webp','van-tri':'./images/course-covers/van-tri.webp','kings-island':'./images/course-covers/kings-island.webp'};const cover=covers[c.id]||covers['kings-island'];$('courseCoverImage').src=cover;$('courseCoverImage').alt=c.name+' 球場景觀';renderHoleGrid()}
 function renderHoleGrid(){const mode=$('half').value,hs=courses[courseIndex].holes.filter(h=>mode==='all'||(mode==='front'?h.number<=9:h.number>=10));$('holeGrid').innerHTML=hs.map(h=>'<button class="holebtn '+(h.number<=9?'front-nine':'back-nine')+'" data-h="'+(h.number-1)+'">'+h.number+'</button>').join('');document.querySelectorAll('.holebtn').forEach(b=>b.onclick=()=>openHole(+b.dataset.h))}
 function showHome(){$('homeView').classList.remove('hidden');$('holeView').classList.add('hidden')}
 function showHole(){$('homeView').classList.add('hidden');$('holeView').classList.remove('hidden');window.scrollTo({top:0,behavior:'instant'})}
@@ -58,11 +58,11 @@ async function init(){
       roundId = 'temporary-' + Date.now();
       roundScores = {};
       selectedTee = (courses[courseIndex].teeNames || []).includes('White') ? 'White' : (courses[courseIndex].teeNames || ['Gold'])[0];
-      $('courseMeta').textContent += ' · 本機記分暫不可用';
+      
     }
   } catch (e) {
-    $('courseName').textContent = '球場資料載入失敗';
-    $('courseMeta').textContent = String(e);
+    $('appCourseTitle').textContent = '球場資料載入失敗';
+    console.error(e);
     console.error(e);
   }
 }
