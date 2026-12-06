@@ -327,3 +327,13 @@
     font-size:19px;
   }
 }
+
+
+/* V55: structured four-part Legend Hill strategy guide */
+#holeView .strategy-part{display:block;padding:12px 14px;margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:#f7faf8;line-height:1.8;}
+#holeView .strategy-part strong{display:block;margin-bottom:3px;color:var(--forest);font-size:17px;font-weight:900;}
+#holeView .strategy-part:nth-child(2){background:#edf5ef;border-color:#d5e6d9;}
+#holeView .strategy-part:nth-child(2) strong{color:#176b50;}
+#holeView .strategy-part:nth-child(3){background:#edf2f9;border-color:#d7e2f0;}
+#holeView .strategy-part:nth-child(3) strong{color:#205fba;}
+#holeView #tip{padding:12px 14px;margin-top:8px;border-left:5px solid #e6a23c;border-radius:8px;background:#fff7e8;line-height:1.8;}
