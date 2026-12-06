@@ -337,3 +337,10 @@
 #holeView .strategy-part:nth-child(3){background:#edf2f9;border-color:#d7e2f0;}
 #holeView .strategy-part:nth-child(3) strong{color:#205fba;}
 #holeView #tip{padding:12px 14px;margin-top:8px;border-left:5px solid #e6a23c;border-radius:8px;background:#fff7e8;line-height:1.8;}
+
+
+/* V58: place return-to-hole-selection directly below the course map */
+#holeView .home-return-row{display:flex;justify-content:flex-end;align-items:center;margin:8px 0 14px;width:100%;}
+#holeView .home-return-row .home-action{flex:0 0 auto;width:auto;min-width:176px;min-height:56px;padding:10px 18px;background:#7136a8;color:#fff;border:1px solid #7136a8;border-radius:12px;font-size:20px;font-weight:900;white-space:nowrap;box-shadow:0 3px 8px #17352d20;}
+#holeView .home-return-row .home-action:active{background:#5c288f;border-color:#5c288f;transform:translateY(1px);}
+#holeView .hole-card > h3{margin:8px 0 6px;}
