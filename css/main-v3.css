@@ -352,3 +352,8 @@
 #holeView .guide-toolbar .home-return-row{display:flex;justify-content:flex-end;align-items:center;flex:0 0 auto;width:auto;margin:0;}
 #holeView .guide-toolbar .home-action{min-width:160px;min-height:52px;padding:9px 14px;font-size:18px;}
 @media(max-width:360px){#holeView .guide-toolbar{gap:6px;}#holeView .guide-toolbar .home-action{min-width:138px;padding:8px 10px;font-size:16px;}}
+
+
+/* V60: enlarge and center the home-page title only */
+body:has(#homeView:not(.hidden)) header h1{text-align:center;font-size:30px;font-weight:900;letter-spacing:1px;line-height:1.3;}
+@media(max-width:390px){body:has(#homeView:not(.hidden)) header h1{font-size:27px;letter-spacing:.5px;}}
