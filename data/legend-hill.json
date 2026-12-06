@@ -22,7 +22,11 @@
         313
       ],
       "description": "【Masters Course 果嶺】\n開局洞球道寬敞開闊。開球瞄準球道右側，避開左側綿延的大型沙坑。成功開球後，以中鐵桿攻向寬大但坡度明顯的果嶺組合，目標放在果嶺中央。\n\n【Legends Course 果嶺】\n入口較寬、坡度較緩，可由左側利用滾動球接近果嶺，較有利於保 Par。",
-      "image": "images/legend-hill/hole-01.webp"
+      "image": "images/legend-hill/hole-01.webp",
+      "commonStrategy": "開局洞球道寬敞。開球瞄準右側，避開左側大型沙坑；理想開球可留下中鐵桿攻果嶺。兩座果嶺坡度都明顯，先以果嶺中央為目標。",
+      "legendsStrategy": "果嶺入口較寬、坡度較柔和。可由左側進攻，讓球順勢滾上果嶺，較容易保 Par。",
+      "mastersStrategy": "果嶺略高，前方沙坑較深。理想進攻角度來自球道左半側，第二桿以受控制的小右曲球（Fade）攻向分層果嶺。",
+      "coachTip": "開球先避開左側沙坑；依果嶺選擇調整落點，Masters 優先取得球道左半側角度。"
     },
     {
       "number": 2,
@@ -34,7 +38,11 @@
         228
       ],
       "description": "【Masters Course 果嶺】\n開球可採較積極的路線，但左側接球區及果嶺附近有水障礙；同時避開球道右側周圍的沙坑。攻向右側果嶺時，第二桿需上坡，並越過前方防守的小型沙坑，選桿是關鍵。\n\n【Legends Course 果嶺】\n球道較直、視野較清楚，可打較高彈道的攻果嶺球；安全策略是瞄準果嶺中央或右側，避開左側水障礙。",
-      "image": "images/legend-hill/hole-02.webp"
+      "image": "images/legend-hill/hole-02.webp",
+      "commonStrategy": "開球可採積極路線，但要避開球道右側沙坑；左側落球區及果嶺附近也要留意水障礙。攻向右側果嶺時，第二桿需要上坡越過前方小沙坑。",
+      "legendsStrategy": "球道較直、視野較清楚，可打較高彈道。安全策略是瞄準果嶺中央偏右，避開左側水障礙。",
+      "mastersStrategy": "果嶺位於交叉沙坑斜後方，必須精準控制距離。最佳進攻位置在交叉沙坑內側轉角前方；果嶺有由後往前的細微坡度。",
+      "coachTip": "先確認使用哪座果嶺；第二桿不要只追距離，應優先取得安全且有利的進攻角度。"
     },
     {
       "number": 3,
@@ -46,7 +54,11 @@
         120
       ],
       "description": "【Masters Course 果嶺】\n攻向 Masters 果嶺時，這是全場最長的 Par 3。寬大的果嶺右側有水障礙防守；球洞略為下坡，距離控制是關鍵。\n\n【Legends Course 果嶺】\n目標大小中等、入口較窄，果嶺周圍的落球緩坡較不陡；安全攻向果嶺中央較理想。",
-      "image": "images/legend-hill/hole-03.webp"
+      "image": "images/legend-hill/hole-03.webp",
+      "commonStrategy": "這是短距離 Par 3；選桿時先確認當天使用哪座果嶺。",
+      "legendsStrategy": "左側有水，果嶺由前往後傾斜，應瞄準中央。中等大小的目標、入口較窄，中央落點較穩妥。",
+      "mastersStrategy": "這是全場最長的 Par 3。大型果嶺右側有水，球洞略為下坡，距離控制是關鍵。果嶺較小、略高且表面起伏；打太長或偏右都會留下困難救球。",
+      "coachTip": "先確認果嶺方向與距離；Masters 尤其要避開右側水域及過長失誤。"
     },
     {
       "number": 4,
@@ -58,7 +70,11 @@
         475
       ],
       "description": "【Masters Course 果嶺】\n這是全場最長的 Par 5，也是第一個狗腿洞。球道中央有多處沙坑，會懲罰偏離路線的開球。長打者若攻向 Masters 果嶺，有機會兩桿上果嶺；右側分層果嶺要求精準規劃攻果嶺球，避免留下困難推桿。\n\n【Legends Course 果嶺】\n果嶺較開闊，留下略微上坡的短距離攻果嶺球；適合採取三桿上果嶺策略，並妥善控制短桿。",
-      "image": "images/legend-hill/hole-04.webp"
+      "image": "images/legend-hill/hole-04.webp",
+      "commonStrategy": "Legends 是全場最長的 Par 5，也是第一個狗腿洞。球道中段沙坑密集，開球偏離路線會受懲罰；Masters 長打者可能兩桿攻果嶺。",
+      "legendsStrategy": "果嶺較開闊，留下略微上坡的短距離攻果嶺球。適合採三桿上果嶺策略，並控制好短桿距離。",
+      "mastersStrategy": "果嶺位於沙坑之間，落球區狹窄。若要兩桿攻果嶺，第二桿需從球道右側精準進攻；果嶺中央深碗狀區域會吸納多數球。",
+      "coachTip": "先把開球放在安全落球區；是否兩桿攻果嶺，取決於第二桿是否能從右側取得精準角度。"
     },
     {
       "number": 5,
@@ -70,7 +86,11 @@
         166
       ],
       "description": "【Masters Course 果嶺】\n中距離 Par 3，兩座高位果嶺周圍都有沙坑，前方另有大型水域防守。選桿非常重要，必須依當日風向及旗位調整。\n\n【Legends Course 果嶺】\n果嶺狹長，右側有較深的斜坡加強防守，果嶺坡面由後方向前方蜿蜒傾斜。",
-      "image": "images/legend-hill/hole-05.webp"
+      "image": "images/legend-hill/hole-05.webp",
+      "commonStrategy": "中距離 Par 3，兩座高位果嶺周圍都有沙坑，前方有大型水池。選桿必須依風向及旗位調整。",
+      "legendsStrategy": "果嶺狹長，右側有較深的側坡保護，坡面由後往前彎曲；以安全落點及距離控制為先。",
+      "mastersStrategy": "果嶺位置較高且有細微起伏；擊球若未落在果嶺中央，會受到較大懲罰。",
+      "coachTip": "先判斷風與旗位，瞄準果嶺中央；不要為了追旗而冒險越過水池或偏離中心。"
     },
     {
       "number": 6,
@@ -82,7 +102,11 @@
         407
       ],
       "description": "【Masters Course 果嶺】\n長打者有機會兩桿攻上果嶺，但狹窄的接球區及果嶺附近的景觀水障礙都具有風險。開球前應先規劃安全的 lay-up 落點，第二桿也要策略性地選擇位置，為第三桿創造最佳攻果嶺角度。\n\n【Legends Course 果嶺】\n果嶺縱深較短，提供多種攻果嶺打法；中央有一道隆起地形，使果嶺兩側形成較緩的坡度。",
-      "image": "images/legend-hill/hole-06.webp"
+      "image": "images/legend-hill/hole-06.webp",
+      "commonStrategy": "長打者有機會兩桿攻果嶺，但狹窄落球區及果嶺附近水域都暗藏風險。開球與第二桿都要預先規劃，為第三桿留下理想角度。",
+      "legendsStrategy": "果嶺縱深較寬容，可採多種進攻方式；中央隆起形成兩側緩坡。",
+      "mastersStrategy": "果嶺起伏明顯，由後往前傾斜。最佳進攻方式是先控制 Lay-up 到球道左側；打過果嶺後方代價很高。",
+      "coachTip": "不要只追求兩桿上果嶺；Masters 優先將球安全放在左側，為第三桿創造角度。"
     },
     {
       "number": 7,
@@ -94,7 +118,11 @@
         108
       ],
       "description": "【Masters Course 果嶺】\n直線型 Par 3，果嶺目標狹窄且起伏明顯。避開沙坑，瞄準果嶺最寬的位置；旗位不同，會大幅改變此洞難度。\n\n【Legends Course 果嶺】\n接球區較窄、邊緣較柔和，但前方沙坑防守嚴密；果嶺上仍有具挑戰性的坡度。",
-      "image": "images/legend-hill/hole-07.webp"
+      "image": "images/legend-hill/hole-07.webp",
+      "commonStrategy": "直線型 Par 3，果嶺狹窄且起伏。避開沙坑，瞄準果嶺最寬處；不同旗位會大幅改變難度。",
+      "legendsStrategy": "落球區較窄、邊緣較柔和，前方有沙坑保護；果嶺本身仍有具挑戰性的坡度。",
+      "mastersStrategy": "果嶺略有分層，左右兩側都有斜坡外溢區（run-off）。距離控制至關重要。",
+      "coachTip": "不要只追旗，優先攻向果嶺最寬處並控制距離，避免球從兩側滾出。"
     },
     {
       "number": 8,
@@ -106,7 +134,11 @@
         480
       ],
       "description": "【Masters Course 果嶺】\n這是一個景觀優美的 Par 5，右側整條球道沿線有大型水域。往右側果嶺的地勢起伏，加上球道轉折，使此洞美麗卻富挑戰。開球宜放在球道左側以避開沙坑，取得較佳攻果嶺角度；第二桿瞄準球道沙坑之間。\n\n【Legends Course 果嶺】\n攻果嶺路線較開放，第二桿可更積極，不必承受過大的失誤代價；果嶺面積大，坡度由右向左緩降。",
-      "image": "images/legend-hill/hole-08.webp"
+      "image": "images/legend-hill/hole-08.webp",
+      "commonStrategy": "右側整條球道沿線有大型湖泊，地勢高低變化及狗腿形狀增加難度。開球放左側避開沙坑，第二桿走球道沙坑之間。",
+      "legendsStrategy": "進攻路線較開放，第二桿可較積極；果嶺面積大，坡度由右向左。",
+      "mastersStrategy": "沙坑迫使球員選擇：保守地將球放在前方偏右，或冒險以第二桿積極進攻。果嶺有多層坡度，旗位挑戰性高。",
+      "coachTip": "開球先瞄左側避開湖泊與沙坑；Masters 第二桿需衡量 Lay-up 與強攻的風險。"
     },
     {
       "number": 9,
@@ -118,7 +150,11 @@
         315
       ],
       "description": "【Masters Course 果嶺】\n前九洞的精彩收尾洞。此洞略帶狗腿，開球避開左側沙坑後，可取得攻向右側雙層果嶺的路線；果嶺兩側有水障礙及沙坑嚴密防守。若選擇左側果嶺，有機會抓 Birdie；為避開水障礙，瞄準果嶺中央。\n\n【Legends Course 果嶺】\n視野較清楚、較容易接近，但果嶺左側全線有水障礙，攻果嶺球必須有信心地瞄準右側。",
-      "image": "images/legend-hill/hole-09.webp"
+      "image": "images/legend-hill/hole-09.webp",
+      "commonStrategy": "前九洞收尾洞，開球略帶狗腿，避開左側沙坑。右側雙層果嶺由水域及沙坑保護；選擇左側果嶺則有機會爭取 Birdie。",
+      "legendsStrategy": "果嶺較容易看清及接近，但左側全線有水。攻果嶺時應有信心地瞄準右側。",
+      "mastersStrategy": "果嶺位置較高，理想落球區受沙坑保護；果嶺由後往前速度快，並有分層。",
+      "coachTip": "開球避開左側沙坑；進攻前確認使用哪座果嶺，並把水障礙留在安全側。"
     },
     {
       "number": 10,
@@ -130,7 +166,11 @@
         282
       ],
       "description": "【Masters Course 果嶺】\n後九洞的理想開局。球道寬敞且上坡，地勢略由右向左傾斜。開球需要控制方向，接著以精準的第二桿攻向有坡度、並由沙坑環繞防守的果嶺。\n\n【Legends Course 果嶺】\n果嶺面積更大、更寬，中央有隆起地形，旗位因此更具挑戰。",
-      "image": "images/legend-hill/hole-10.webp"
+      "image": "images/legend-hill/hole-10.webp",
+      "commonStrategy": "後九洞開局，球道寬敞且上坡，地勢略由右向左。開球需控制方向，第二桿要準確攻向有沙坑防守的斜坡果嶺。",
+      "legendsStrategy": "果嶺面積較大、較寬，中央有隆起，旗位會形成不同難度。",
+      "mastersStrategy": "果嶺面積寬裕，坡度由前往後有細微變化；若球落在果嶺邊緣、形成短側位置，會受到懲罰。",
+      "coachTip": "上坡開球先求方向穩定；第二桿避免短側失誤，依旗位選擇果嶺安全區。"
     },
     {
       "number": 11,
@@ -142,7 +182,11 @@
         101
       ],
       "description": "【Masters Course 果嶺】\n攻向左側島型果嶺時，這個 Par 3 是一項考驗。無論攻向哪一座果嶺，都要特別留意選桿及果嶺起伏，旗位尤其重要。\n\n【Legends Course 果嶺】\n採島型果嶺設計，坡度由後向前；鼓勵積極開球，但選桿必須極為精準。",
-      "image": "images/legend-hill/hole-11.webp"
+      "image": "images/legend-hill/hole-11.webp",
+      "commonStrategy": "此 Par 3 依使用的果嶺而有不同挑戰。選桿及果嶺起伏判讀重要，旗位會影響難度。",
+      "legendsStrategy": "島型果嶺，由後往前傾斜。選桿必須精準，避免因距離不足或過長而落水。",
+      "mastersStrategy": "進攻入口較窄，並有沙坑保護；果嶺起伏比另一側更明顯。",
+      "coachTip": "先確認當天果嶺位置及旗位；島型果嶺尤其以精準距離為先，不勉強追旗。"
     },
     {
       "number": 12,
@@ -154,7 +198,11 @@
         379
       ],
       "description": "【Masters Course 果嶺】\n球道筆直，適合積極開球；但要打出好成績，關鍵是避開左側水域。依當日使用的雙果嶺位置不同，攻果嶺的選桿可能有很大差異。\n\n【Legends Course 果嶺】\n沙坑防守嚴密，果嶺入口狹窄，較高彈道的攻果嶺球有利；接球區則較平坦、寬敞。",
-      "image": "images/legend-hill/hole-12.webp"
+      "image": "images/legend-hill/hole-12.webp",
+      "commonStrategy": "球道筆直，適合強力開球；避開左側湖泊是打好此洞的關鍵。依使用的雙果嶺位置，攻果嶺選桿可能差異很大。",
+      "legendsStrategy": "沙坑防守嚴密、入口狹窄，較高彈道的攻果嶺球有利；落球區較平坦且寬。",
+      "mastersStrategy": "果嶺位於沙坑後方且呈斜向，位置略高；必須從球道正確一側進攻，才能接近旗位。",
+      "coachTip": "開球避開左側湖泊，並依果嶺方向選擇球道側邊，為第二桿保留角度。"
     },
     {
       "number": 13,
@@ -166,7 +214,11 @@
         397
       ],
       "description": "【Masters Course 果嶺】\n長打者有機會提早攻上果嶺，尤其攻向 Legends 果嶺時，更具挑戰與成就感。開球優先放在球道左側，取得攻向果嶺高處的最佳角度。\n\n【Legends Course 果嶺】\n入口較開放，果嶺呈斜向且狹窄，適合以短桿積極進攻；務必避開果嶺前方的深沙坑。",
-      "image": "images/legend-hill/hole-13.webp"
+      "image": "images/legend-hill/hole-13.webp",
+      "commonStrategy": "長打者有機會積極進攻，尤其攻向 Legends 果嶺時具有風險與回報。開球優先放在球道左側，以取得攻向高台果嶺的角度。",
+      "legendsStrategy": "入口較開放，但果嶺狹長且呈斜向；可用短桿積極進攻，務必避開前方深沙坑。",
+      "mastersStrategy": "果嶺容易接近，進攻路線沒有沙坑防守；適合把握機會積極攻果嶺。",
+      "coachTip": "開球先爭取左側角度；攻 Legends 果嶺時特別留意前方深沙坑。"
     },
     {
       "number": 14,
@@ -178,7 +230,11 @@
         335
       ],
       "description": "【Masters Course 果嶺】\n此洞向右狗腿，距離較短；開球應妥善選擇落點，優先放在球道左側，以打開直攻果嶺的路線。兩座果嶺都有坡度，擊球前務必確認旗位。\n\n【Legends Course 果嶺】\n果嶺位於高處且部分被遮擋，前後兩側都有球可能滾離果嶺的斜坡區。",
-      "image": "images/legend-hill/hole-14.webp"
+      "image": "images/legend-hill/hole-14.webp",
+      "commonStrategy": "短距離右狗腿洞，開球應優先放在球道左側，打開直攻果嶺路線。兩座果嶺都有坡度，擊球前確認旗位。",
+      "legendsStrategy": "果嶺位置較高且略被遮擋，前後兩側都有容易讓球滾出果嶺的區域。",
+      "mastersStrategy": "果嶺狹窄且呈斜向，沙坑防守嚴密；挑戰進攻路線可取得較佳機會。",
+      "coachTip": "開球偏左取得直線角度；攻果嶺前確認旗位，避免球從前後斜坡滾出。"
     },
     {
       "number": 15,
@@ -190,7 +246,11 @@
         95
       ],
       "description": "【Masters Course 果嶺】\n這是全場最短的 Par 3 之一，水障礙沿著果嶺左側形成完整防線。建議採取策略性打法，瞄準果嶺中央以降低風險。不要被洞長短的外觀迷惑，風勢可能讓此洞變得複雜且難以預測。\n\n【Legends Course 果嶺】\n果嶺表面較平坦、入口直接，坡度由右向左蜿蜒。",
-      "image": "images/legend-hill/hole-15.webp"
+      "image": "images/legend-hill/hole-15.webp",
+      "commonStrategy": "短距離 Par 3，水域沿果嶺左側形成完整防線。建議瞄準果嶺中央；風勢可能讓此洞比表面看起來更難。",
+      "legendsStrategy": "果嶺較平坦、正面入口直接，坡度由右向左延伸；以中央落點較安全。",
+      "mastersStrategy": "果嶺四周都有沙坑保護，並有明顯由後往前的坡度。",
+      "coachTip": "先判斷風勢，瞄準果嶺中央；Masters 需額外留意四周沙坑及前後坡度。"
     },
     {
       "number": 16,
@@ -202,7 +262,11 @@
         266
       ],
       "description": "【Masters Course 果嶺】\n短 Par 4，長打者有機會將開球送到果嶺附近，只留下短桿攻洞；但偏離目標的攻果嶺球容易受到沙坑懲罰。對高差點球友而言，從發球台先打 lay-up 可能是更明智的選擇。\n\n【Legends Course 果嶺】\n果嶺相對球道呈較窄的斜角，但安全容錯較高，尤其從右側進攻較有利；果嶺左右兩側都有落球緩坡區。",
-      "image": "images/legend-hill/hole-16.webp"
+      "image": "images/legend-hill/hole-16.webp",
+      "commonStrategy": "短 Par 4，長打者有機會將球打到果嶺附近，只留下短桿；偏離目標的攻果嶺球容易落入沙坑。高差點球員可考慮從發球台先 Lay-up。",
+      "legendsStrategy": "果嶺相對球道呈狹窄斜角，從右側進攻容錯率較高；左右兩側都有斜坡外溢區。",
+      "mastersStrategy": "果嶺較小且略高，表面相對平坦；需要較高彈道攻果嶺，沙坑會懲罰偏離的進攻球。",
+      "coachTip": "短洞不代表必須強攻；依自身距離及球位選擇直攻或 Lay-up，避免沙坑失誤。"
     },
     {
       "number": 17,
@@ -214,7 +278,11 @@
         448
       ],
       "description": "【Masters Course 果嶺】\n最後一個 Par 5 充滿誘惑，長打者可能想挑戰兩桿上果嶺。沙坑與細微地形變化考驗判斷及擊球執行；果嶺面積大，攻果嶺球的距離控制尤其重要。\n\n【Legends Course 果嶺】\n果嶺寬大，但左側有水障礙嚴密防守；果嶺由後向前傾斜，鼓勵積極攻果嶺以爭取 Birdie。",
-      "image": "images/legend-hill/hole-17.webp"
+      "image": "images/legend-hill/hole-17.webp",
+      "commonStrategy": "最後一個 Par 5，長打者可能想兩桿攻果嶺；沙坑與細微高低差考驗判斷。果嶺大，攻果嶺距離控制重要。",
+      "legendsStrategy": "果嶺寬大，左側有水域保護；坡度由後往前，適合積極進攻以爭取 Birdie，但須避開左側水域。",
+      "mastersStrategy": "果嶺位置較高，坡度由左向右有明顯變化；果嶺防守嚴密，攻果嶺選桿尤其重要。",
+      "coachTip": "第二桿先評估沙坑、地形與剩餘距離；Masters 要留意左至右坡度，Legends 避開左側水域。"
     },
     {
       "number": 18,
@@ -226,7 +294,11 @@
         384
       ],
       "description": "【Masters Course 果嶺】\n充滿挑戰的收官洞，開球必須越過大型水域。接著可選擇攻向左側、由水域防守的果嶺，或右側位置較高的果嶺；兩座果嶺都由後向前傾斜。兩個不同果嶺提供最後一項策略考驗。\n\n【Legends Course 果嶺】\n果嶺視野較開闊、較容易判讀；瞄準果嶺中央，避開橫向掃過的危險坡面，為整輪畫下好句點。",
-      "image": "images/legend-hill/hole-18.webp"
+      "image": "images/legend-hill/hole-18.webp",
+      "commonStrategy": "強力收官洞，開球必須越過大型水域；第二桿面對左側有水防守的果嶺或右側略高的果嶺。兩座果嶺都由後往前傾斜。",
+      "legendsStrategy": "官方原文末句截斷於「avoid the swe…」，可確認果嶺視野較開闊、較容易判讀；其餘未完整提供，不自行補寫。",
+      "mastersStrategy": "果嶺位置較高，周圍有沙坑環繞，最後一桿需要精準進攻。",
+      "coachTip": "開球先安全越過水域；第二桿依使用的果嶺選擇安全角度，避免在收官洞冒險。"
     }
   ]
 }
