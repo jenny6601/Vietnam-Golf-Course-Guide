@@ -23,20 +23,20 @@
       ],
       "description": "【Masters Course 果嶺】\n開局洞球道寬敞開闊。開球瞄準球道右側，避開左側綿延的大型沙坑。成功開球後，以中鐵桿攻向寬大但坡度明顯的果嶺組合，目標放在果嶺中央。\n\n【Legends Course 果嶺】\n入口較寬、坡度較緩，可由左側利用滾動球接近果嶺，較有利於保 Par。",
       "image": "images/legend-hill/hole-01.webp",
-      "commonStrategy": "開局洞球道寬敞。開球瞄準右側，避開左側大型沙坑；理想開球可留下中鐵桿攻果嶺。兩座果嶺坡度都明顯，先以果嶺中央為目標。",
+      "commonStrategy": "開局洞球道寬敞。開球瞄準右側，避開左側大型沙坑；成功開球後以中鐵桿攻向果嶺，先以果嶺中央為目標。",
       "legendsStrategy": "果嶺入口較寬、坡度較柔和。可由左側進攻，讓球順勢滾上果嶺，較容易保 Par。",
       "mastersStrategy": "Masters 果嶺寬大但坡度明顯，先以果嶺中央為目標，避免只追旗位而留下跨越大坡度的推桿。",
       "coachTip": "開球先避開左側大型沙坑；Masters 果嶺以中央為目標，Legends 可利用左側滾動球接近果嶺。",
       "quickRead": {
         "drive": "瞄準球道右側，避開左側大型沙坑。",
-        "approach": "保留中鐵桿距離；Masters 從球道左半側找角度。",
+        "approach": "開局洞球道寬敞。開球瞄準右側，避開左側大型沙坑；成功開球後以中鐵桿攻向果嶺，先以果嶺中央為目標。",
         "reminder": "開球先避開左側大型沙坑；Masters 果嶺以中央為目標，Legends 可利用左側滾動球接近果嶺。"
       },
       "supplementaryAnalysis": "開球先求方向。第二桿依果嶺版本選擇進攻路線，不必直接追旗。",
-      "fullStrategy": "發球策略：瞄準球道右側，避開左側大型沙坑。\n\n第二桿策略：保留中鐵桿距離；Masters 從球道左半側找角度。\n\nLegends Course：果嶺入口較寬、坡度較柔和。可由左側進攻，讓球順勢滾上果嶺，較容易保 Par。\n\nMasters Course：Masters 果嶺寬大但坡度明顯，先以果嶺中央為目標，避免只追旗位而留下跨越大坡度的推桿。\n\n教練重點提示：開球先避開左側大型沙坑；Masters 果嶺以中央為目標，Legends 可利用左側滾動球接近果嶺。",
+      "fullStrategy": "發球策略：瞄準球道右側，避開左側大型沙坑。\n\n第二桿策略：開局洞球道寬敞。開球瞄準右側，避開左側大型沙坑；成功開球後以中鐵桿攻向果嶺，先以果嶺中央為目標。\n\nLegends Course：果嶺入口較寬、坡度較柔和。可由左側進攻，讓球順勢滾上果嶺，較容易保 Par。\n\nMasters Course：Masters 果嶺寬大但坡度明顯，先以果嶺中央為目標，避免只追旗位而留下跨越大坡度的推桿。\n\n教練重點提示：開球先避開左側大型沙坑；Masters 果嶺以中央為目標，Legends 可利用左側滾動球接近果嶺。",
       "legendsSide": "左",
       "mastersSide": "右",
-      "secondStrategy": "保留中鐵桿距離；Masters 從球道左半側找角度。"
+      "secondStrategy": "成功開球後以中鐵桿攻果嶺中央，先求安全上果嶺。"
     },
     {
       "number": 2,
