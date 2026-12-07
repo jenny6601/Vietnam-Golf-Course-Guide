@@ -1,0 +1,401 @@
+:root{--forest:#103d35;--leaf:#e9f2ed;--gold:#d7b66a;--ink:#172b27;--muted:#65766f;--line:#dce6e1;--red:#d84343;--white:#fff}*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}header{background:var(--forest);color:white;padding:18px max(16px,calc((100vw - 980px)/2));position:sticky;top:0;z-index:5}header h1{font-size:20px;margin:0}header p{font-size:12px;margin:4px 0 0;color:#d5e6de}.wrap{max-width:980px;margin:auto;padding:16px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.tab,.holebtn,.action{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--forest);padding:11px 7px;font-weight:700}.tab.active,.holebtn.active,.action.primary{background:var(--forest);color:#fff;border-color:var(--forest)}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:13px;box-shadow:0 4px 16px #183b3010}.headrow,.line{display:flex;justify-content:space-between;align-items:center;gap:10px}.headrow h2{font-size:19px;margin:0}.muted{font-size:12px;color:var(--muted)}a{color:#176b57}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0}.toolbar select,.select{padding:9px;border:1px solid var(--line);border-radius:9px;background:white}.holegrid{display:grid;grid-template-columns:repeat(9,1fr);gap:7px}.holebtn{padding:12px 0;min-height:46px}.hole-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:2px 0 12px}.hole-nav h2{font-size:23px;text-align:center;margin:0;white-space:nowrap}.hole-nav-btn{border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--forest);font-weight:750;padding:11px 8px;min-width:74px}.hole-nav-btn:last-child{justify-self:end}.hole-nav-btn:disabled{opacity:.35}.hole-card{padding:16px}.holehead{display:flex;justify-content:flex-end;align-items:center}.par{background:var(--leaf);border-radius:9px;padding:7px 10px;font-weight:700}.tee-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}.tee-card{border:2px solid transparent;border-radius:11px;padding:10px 3px;text-align:center;min-width:0;color:#172b27;opacity:.88}.tee-card b{display:block;font-size:19px}.tee-card small{font-size:11px}.tee-card.selected{border-color:var(--forest);box-shadow:0 0 0 2px #103d3520;opacity:1}.tee-gold{background:#f5e7b9}.tee-blue{background:#dceafa}.tee-white{background:#f4f5f3;border-color:#e3e7e4}.tee-red{background:#f8dddd}.tee-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin:8px 0}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;border:2px solid #333;vertical-align:-1px}.dot.red{background:#e23b3b;border-color:#a51e1e}.dot.white{background:#fff;border-color:#5c6662}.mapwrap{position:relative;background:#eef3ef;border-radius:12px;overflow:hidden;text-align:center;margin:12px 0}.mapwrap img{display:block;width:100% !important;height:auto !important;max-width:100%;max-height:none !important;object-fit:initial !important;object-position:initial}.mapempty{padding:55px 10px;color:var(--muted)}.map-overlay{position:absolute;inset:0;pointer-events:none;z-index:2}.map-overlay .tee-pin{position:absolute;width:15px;height:15px;border-radius:50%;border:2px solid white;box-shadow:0 1px 5px #0009;transform:translate(-50%,-50%)}.landing-pin{position:absolute;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#f4c542;border:3px solid #fff;box-shadow:0 2px 8px #0008;color:#26321d;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1}.landing-pin b{font-size:13px}.landing-pin small{font-size:8px;letter-spacing:.5px}.tee-pin.red{background:var(--red)}.tee-pin.white{background:#fff;border:2px solid #46514d}.teePinNote,.par3-note{line-height:1.5}.par3-note{font-size:13px;color:var(--muted);margin:8px 0 18px}.desc{line-height:1.7;font-size:14px}.hole-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.hole-actions .home-action{grid-column:1/-1}.action{min-height:46px}.score-open{font-size:17px}.score-dialog{border:0;border-radius:18px;padding:0;width:min(94vw,480px);max-height:90vh;box-shadow:0 18px 60px #0005}.score-dialog::backdrop{background:#0a211dcc}.score-dialog form{padding:20px;max-height:90vh;overflow:auto}.dialog-head{display:flex;align-items:center;justify-content:space-between}.dialog-head h2{margin:0;font-size:22px}.close-dialog{border:0;background:#eef3ef;border-radius:50%;width:36px;height:36px;font-size:25px;color:var(--forest)}.scoregrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.scorebox{background:#f3f7f4;border-radius:10px;padding:10px}.scorebox label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.scorebox input{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px;background:white}.note{width:100%;min-height:82px;border:1px solid var(--line);border-radius:9px;padding:10px}.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.total{background:var(--forest);color:white;text-align:center;padding:10px;border-radius:10px}.total b{display:block;font-size:20px}.total small{font-size:11px;color:#d7e6df}.actions{display:flex;gap:8px;margin-top:12px}.action{flex:1}.save-score{width:100%;margin-top:14px}.score-table{width:100%;border-collapse:collapse;font-size:12px}.score-table th,.score-table td{border-bottom:1px solid var(--line);padding:7px 4px;text-align:center}.score-table th{color:var(--muted)}.warning{background:#fff6df;border:1px solid #ead8a6;padding:10px;border-radius:10px;font-size:12px;line-height:1.5}.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}#holeView{max-width:720px;margin:0 auto}@media(min-width:700px){.wrap{padding:24px}.holegrid{grid-template-columns:repeat(18,1fr)}#holeView{max-width:820px}.hole-card{padding:22px}.mapwrap img{max-height:820px}}@media(max-width:390px){.wrap{padding:12px}.hole-nav h2{font-size:20px}.hole-nav-btn{min-width:62px;padding:10px 5px}.tee-card b{font-size:17px}.tee-card small{font-size:10px}}
+
+/* Clean mobile hole layout: map owns the remaining viewport */
+@media(max-width:600px){
+  .wrap{padding:10px}
+  #holeView{max-width:100%;margin:0}
+  .hole-nav{
+    display:grid;
+    grid-template-columns:minmax(64px,1fr) auto minmax(64px,1fr);
+    align-items:center;
+    gap:6px;
+    margin:0 0 8px;
+  }
+  .hole-nav h2{font-size:20px}
+  .hole-title-group{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0}
+  .par{background:#174f43;color:#fff;padding:6px 8px;font-size:13px;white-space:nowrap}
+  .hole-nav-btn{min-width:0;padding:9px 5px;font-size:14px;white-space:nowrap}
+  #holeView .hole-card{padding:10px;display:block}
+  #holeView .tee-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 8px}
+  #holeView .tee-card{min-height:50px;padding:8px 2px;display:flex;align-items:center;justify-content:center}
+  #holeView .tee-card b{font-size:20px;line-height:1}
+  #holeView .tee-card small{display:none}
+  #holeView #teeLegend{margin:6px 0}
+  #holeView #mapArea{
+    width:100%;
+    height:var(--hole-map-height,60vh);
+    min-height:var(--hole-map-height,60vh);
+    margin:6px 0 10px;
+    padding:0;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff;
+    border-radius:12px;
+  }
+  #holeView #mapArea img{
+    display:block;
+    width:100%;
+    height:100%;
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+    object-position:center center;
+  }
+  #holeView #teePinNote,
+  #holeView #par3Note,
+  #holeView .hole-card h3,
+  #holeView .hole-card h4,
+  #holeView .hole-card .desc,
+  #holeView .hole-actions,
+  #holeView #holeProgress{margin-top:16px}
+}
+
+/* V3.5: full-width natural-ratio course image; no height-based shrinking */
+@media(max-width:600px){
+  .wrap{padding:8px}
+  #holeView{max-width:100%;margin:0}
+  .hole-nav{margin:0 0 8px}
+  #holeView .hole-card{padding:8px}
+  #holeView .tee-cards{margin:0 0 8px}
+  #holeView #mapArea{
+    display:block;
+    width:100%;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    margin:4px 0 12px;
+    padding:0;
+    overflow:visible;
+    background:transparent;
+  }
+  #holeView #mapArea img{
+    display:block;
+    width:100% !important;
+    height:auto !important;
+    max-width:100%;
+    max-height:none !important;
+    object-fit:initial !important;
+    object-position:initial !important;
+  }
+}
+
+
+/* V3.6: force the course map image to use the full available mobile width */
+@media (max-width: 600px) {
+  #holeView .mapwrap {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    display: block !important;
+    overflow: visible !important;
+    text-align: left !important;
+  }
+  #holeView .mapwrap > img#courseImage {
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    object-fit: fill !important;
+  }
+}
+
+
+/* V3.7: map fills the available width and grows proportionally in height */
+#holeView #mapArea{width:100%;max-width:100%;height:auto;min-height:0;max-height:none;display:block;overflow:visible;}
+#holeView #mapArea img{display:block;width:100% !important;height:auto !important;max-width:100% !important;max-height:none !important;object-fit:fill !important;}
+
+/* V3.8: explicit sizing for the actual course image element */
+@media(max-width:600px){
+  #holeView .hole-card #mapArea{
+    display:block !important;
+    width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    overflow:visible !important;
+    text-align:left !important;
+  }
+  #holeView .hole-card #mapArea > img#courseImage{
+    display:block !important;
+    width:100% !important;
+    min-width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    min-height:0 !important;
+    max-height:none !important;
+    object-fit:unset !important;
+    margin:0 !important;
+  }
+}
+
+
+/* V3.9: compact tee selector, strong tee colors, remove tee legend */
+#holeView #teeLegend{display:none !important;}
+#holeView .tee-cards{gap:7px;margin:8px 0 8px;}
+#holeView .tee-card{
+  min-height:62px;
+  height:62px;
+  padding:4px 2px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:2px solid transparent;
+  border-radius:12px;
+  opacity:1;
+}
+#holeView .tee-card b{font-size:21px;line-height:1.1;color:inherit;}
+#holeView .tee-card small{display:none !important;}
+#holeView .tee-card.tee-gold{background:#f2c400;color:#172b27;}
+#holeView .tee-card.tee-blue{background:#1456c0;color:#fff;}
+#holeView .tee-card.tee-white{background:#fff;color:#172b27;border-color:#d5d9d7;}
+#holeView .tee-card.tee-red{background:#e51b36;color:#fff;}
+#holeView .tee-card.selected{border:3px solid var(--forest);box-shadow:0 0 0 2px #103d3520;}
+@media(max-width:600px){
+  #holeView .tee-cards{gap:6px;margin:3px 0 4px;}
+  #holeView .tee-card{height:48px;min-height:48px;padding:2px 1px;border-radius:10px;}
+  #holeView .tee-card b{font-size:19px;}
+}
+
+/* Score summary: OUT / IN are actionable nine-hole views */
+.total-link{width:100%;border:0;cursor:pointer;font:inherit;background:var(--forest);color:#fff;}
+.total-link:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+.total-link:active{transform:translateY(1px);}
+
+/* V3.12: replace homepage warning/footer with selected course hero image */
+.course-cover{margin:14px 0 18px;border-radius:16px;overflow:hidden;background:#e8efea;box-shadow:0 4px 16px #183b3010;}
+.course-cover img{display:block;width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover;object-position:center;}
+@media(min-width:700px){.course-cover img{max-height:440px;}}
+
+
+/* V3.13: clearer hole selector and course-name map banner */
+@media(max-width:600px){
+  #holeGrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;}
+  #homeView .holegrid{padding:4px 2px 6px;}
+  #homeView .holebtn{
+    min-height:58px;
+    padding:8px 0;
+    border:1.5px solid #cbd9d2;
+    border-radius:14px;
+    background:linear-gradient(180deg,#fff 0%,#f3f8f5 100%);
+    color:#12483d;
+    font-size:28px;
+    font-weight:850;
+    box-shadow:0 2px 5px #173d3012;
+    transition:transform .12s ease,background .12s ease;
+  }
+  #homeView .holebtn:active{transform:scale(.96);background:#e2eee8;}
+}
+@media(min-width:601px){
+  #homeView .holebtn{min-height:54px;font-size:24px;font-weight:850;border-radius:12px;}
+}
+#holeView #mapArea{position:relative;}
+
+#holeView #mapArea img{border-radius:0 0 10px 10px;}
+
+
+/* Front nine green; back nine blue */
+#homeView .holebtn.front-nine{background:#176b50;color:#fff;border-color:#176b50;}
+#homeView .holebtn.back-nine{background:#205fba;color:#fff;border-color:#205fba;}
+#homeView .holebtn.front-nine:active,#homeView .holebtn.back-nine:active{filter:brightness(.9);}
+
+
+/* V44: remove per-hole explanatory notes and improve reading size */
+#holeView #teePinNote,
+#holeView #par3Note{display:none !important;}
+#holeView .hole-card .desc{font-size:18px;line-height:1.85;}
+#holeView .hole-card h3{font-size:23px;line-height:1.45;}
+#holeView .hole-card h4{font-size:21px;line-height:1.45;}
+@media(max-width:600px){
+  #holeView .hole-card .desc{font-size:18px;line-height:1.9;}
+  #holeView .hole-card h3{font-size:23px;}
+  #holeView .hole-card h4{font-size:21px;}
+}
+
+
+/* V45: place return-to-hole-selection button beside guide heading */
+#holeView .guide-heading-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 8px;}
+#holeView .guide-heading-row h3{margin:0;flex:1;}
+#holeView .guide-heading-row .home-action{flex:0 0 auto;min-width:142px;min-height:48px;padding:9px 12px;font-size:16px;white-space:nowrap;}
+
+
+/* V46: prominent purple return-to-hole-selection button */
+#holeView .guide-heading-row .home-action{
+  background:#7136a8;
+  color:#fff;
+  border:1px solid #7136a8;
+  font-size:20px;
+  font-weight:850;
+  min-height:54px;
+  padding:10px 16px;
+  border-radius:12px;
+}
+#holeView .guide-heading-row .home-action:active{background:#5c288f;border-color:#5c288f;}
+
+
+/* V47: orange next-hole button and larger score button text */
+#holeView #nextAfterScore{
+  background:#e87924;
+  color:#fff;
+  border-color:#e87924;
+  font-size:20px;
+  font-weight:850;
+  min-height:54px;
+}
+#holeView #nextAfterScore:active{background:#c96316;border-color:#c96316;}
+#holeView #openScore{
+  font-size:21px;
+  font-weight:850;
+  min-height:54px;
+}
+
+
+/* V48: redesigned hole navigation controls */
+#holeView .hole-nav{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:stretch;margin:4px 0 14px;}
+#holeView .hole-nav-btn{width:100%;min-width:0;min-height:64px;padding:10px 8px;display:flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:14px;color:#fff;font-size:21px;line-height:1.1;font-weight:850;box-shadow:0 3px 8px #17352d20;white-space:nowrap;}
+#holeView #prevHole{background:#2468a8;}
+#holeView #nextHole{background:#e87924;justify-self:stretch;}
+#holeView .hole-nav-btn:disabled{opacity:.42;}
+#holeView .hole-title-group{min-width:136px;display:flex;align-items:center;justify-content:center;gap:7px;padding:7px 10px;background:#edf4f0;border:1px solid #d8e6de;border-radius:14px;}
+#holeView .hole-nav h2{font-size:24px;font-weight:900;letter-spacing:-.4px;color:#103d35;text-align:center;}
+#holeView .hole-nav .par{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:6px 10px;border-radius:9px;background:#103d35;color:#fff;font-size:17px;font-weight:850;white-space:nowrap;}
+@media(max-width:390px){#holeView .hole-nav{gap:6px;}#holeView .hole-nav-btn{min-height:58px;font-size:18px;padding:8px 4px;gap:4px;}#holeView .hole-title-group{min-width:124px;gap:5px;padding:6px 7px;}#holeView .hole-nav h2{font-size:21px;}#holeView .hole-nav .par{font-size:15px;min-height:34px;padding:5px 7px;}}
+
+
+/* V49: three horizontal cells; wide green center, compact blue/purple sides */
+#holeView .hole-nav{display:grid;grid-template-columns:minmax(0,0.78fr) minmax(0,1.65fr) minmax(0,0.78fr);gap:8px;align-items:stretch;}
+#holeView .hole-nav-btn{min-width:0;width:100%;min-height:62px;padding:8px 5px;display:flex;align-items:center;justify-content:center;gap:4px;border:0;border-radius:12px;color:#fff;font-size:18px;font-weight:850;white-space:nowrap;}
+#holeView #prevHole{background:#2468a8;}
+#holeView #nextHole{background:#7136a8;justify-self:stretch;}
+#holeView .hole-title-group{min-width:0;width:100%;min-height:62px;padding:7px 8px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:9px;background:#176b50;border:0;border-radius:12px;color:#fff;white-space:nowrap;}
+#holeView .hole-nav h2{margin:0;color:#fff;font-size:23px;font-weight:900;letter-spacing:0;white-space:nowrap;}
+#holeView .hole-nav .par{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 9px;background:#fff;color:#176b50;border-radius:8px;font-size:17px;font-weight:900;white-space:nowrap;}
+@media(max-width:390px){#holeView .hole-nav{grid-template-columns:minmax(0,0.76fr) minmax(0,1.7fr) minmax(0,0.76fr);gap:6px;}#holeView .hole-nav-btn{min-height:58px;font-size:16px;padding:7px 3px;gap:2px;}#holeView .hole-title-group{min-height:58px;padding:6px 4px;gap:5px;}#holeView .hole-nav h2{font-size:20px;}#holeView .hole-nav .par{min-height:32px;padding:4px 6px;font-size:14px;}}
+
+
+/* V50: improve readability of the three-cell hole navigation */
+#holeView .hole-nav-btn{font-size:22px;font-weight:900;min-height:68px;}
+#holeView .hole-nav h2{font-size:28px;font-weight:950;}
+#holeView .hole-nav .par{font-size:19px;font-weight:900;min-height:40px;padding:6px 11px;}
+@media(max-width:390px){
+  #holeView .hole-nav-btn{font-size:19px;min-height:64px;}
+  #holeView .hole-nav h2{font-size:24px;}
+  #holeView .hole-nav .par{font-size:17px;min-height:36px;padding:5px 8px;}
+}
+
+
+/* V51: larger, heavier navigation arrows */
+#holeView .hole-nav-btn{font-size:22px;}
+#holeView .hole-nav-btn .nav-arrow,
+#holeView .hole-nav-btn .arrow,
+#holeView .hole-nav-btn svg{font-size:30px;font-weight:950;stroke-width:3.5;}
+#holeView #prevHole,#holeView #nextHole{font-weight:950;}
+#holeView #prevHole::first-letter,
+#holeView #nextHole::first-letter{font-size:30px;font-weight:950;}
+@media(max-width:390px){#holeView .hole-nav-btn .nav-arrow,#holeView .hole-nav-btn .arrow,#holeView .hole-nav-btn svg{font-size:27px;stroke-width:3.5;}}
+
+
+/* V52: dedicated arrow elements with explicit size and weight */
+#holeView .hole-nav-btn .nav-arrow{display:inline-block;font-family:Arial,sans-serif;font-size:38px;font-weight:900;line-height:.85;-webkit-text-stroke:1.4px currentColor;transform:scaleX(1.08);}
+#holeView #prevHole .nav-arrow{margin-right:2px;}
+#holeView #nextHole .nav-arrow{margin-left:2px;}
+@media(max-width:390px){#holeView .hole-nav-btn .nav-arrow{font-size:34px;-webkit-text-stroke:1.3px currentColor;}}
+
+
+/* V53: enlarge Par badge for clearer distinction */
+#holeView .hole-title-group .par{
+  min-height:46px;
+  padding:8px 15px;
+  font-size:22px;
+  font-weight:950;
+  border-radius:10px;
+  line-height:1.1;
+}
+@media(max-width:390px){
+  #holeView .hole-title-group .par{
+    min-height:42px;
+    padding:7px 12px;
+    font-size:19px;
+  }
+}
+
+
+/* V55: structured four-part Legend Hill strategy guide */
+#holeView .strategy-part{display:block;padding:12px 14px;margin:0 0 10px;border:1px solid var(--line);border-radius:12px;background:#f7faf8;line-height:1.8;}
+#holeView .strategy-part strong{display:block;margin-bottom:3px;color:var(--forest);font-size:17px;font-weight:900;}
+#holeView .strategy-part:nth-child(2){background:#edf5ef;border-color:#d5e6d9;}
+#holeView .strategy-part:nth-child(2) strong{color:#176b50;}
+#holeView .strategy-part:nth-child(3){background:#edf2f9;border-color:#d7e2f0;}
+#holeView .strategy-part:nth-child(3) strong{color:#205fba;}
+#holeView #tip{padding:12px 14px;margin-top:8px;border-left:5px solid #e6a23c;border-radius:8px;background:#fff7e8;line-height:1.8;}
+
+
+/* V58: place return-to-hole-selection directly below the course map */
+#holeView .home-return-row{display:flex;justify-content:flex-end;align-items:center;margin:8px 0 14px;width:100%;}
+#holeView .home-return-row .home-action{flex:0 0 auto;width:auto;min-width:176px;min-height:56px;padding:10px 18px;background:#7136a8;color:#fff;border:1px solid #7136a8;border-radius:12px;font-size:20px;font-weight:900;white-space:nowrap;box-shadow:0 3px 8px #17352d20;}
+#holeView .home-return-row .home-action:active{background:#5c288f;border-color:#5c288f;transform:translateY(1px);}
+#holeView .hole-card > h3{margin:8px 0 6px;}
+
+
+/* V59: align guide heading and return button on one row */
+#holeView .guide-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:10px 0 12px;}
+#holeView .guide-toolbar h3{margin:0;flex:1;min-width:0;}
+#holeView .guide-toolbar .home-return-row{display:flex;justify-content:flex-end;align-items:center;flex:0 0 auto;width:auto;margin:0;}
+#holeView .guide-toolbar .home-action{min-width:160px;min-height:52px;padding:9px 14px;font-size:18px;}
+@media(max-width:360px){#holeView .guide-toolbar{gap:6px;}#holeView .guide-toolbar .home-action{min-width:138px;padding:8px 10px;font-size:16px;}}
+
+
+
+/* V61: explicit home-page title alignment */
+body.home-screen header h1{text-align:center;font-size:32px;font-weight:900;letter-spacing:1px;line-height:1.3;width:100%;}
+@media(max-width:390px){body.home-screen header h1{font-size:30px;letter-spacing:.5px;}}
+
+
+/* V62 preview-only: reliable centered home title */
+body.home-screen header{display:flex;justify-content:center;align-items:center;text-align:center;}
+body.home-screen header h1{width:100%;text-align:center;font-size:32px;font-weight:900;letter-spacing:1px;line-height:1.3;}
+@media(max-width:390px){body.home-screen header h1{font-size:30px;letter-spacing:.5px;}}
+
+
+/* V70 live preview: high-contrast selected tee */
+#teeCards .tee-card{
+  position:relative !important;
+  transition:box-shadow .15s ease,transform .15s ease,outline-color .15s ease !important;
+}
+#teeCards .tee-card.selected{
+  z-index:5 !important;
+  border:5px solid #103d35 !important;
+  outline:4px solid #f2c230 !important;
+  outline-offset:2px !important;
+  box-shadow:0 0 0 4px #fff,0 0 0 8px #d2a51b,0 7px 16px #102f2870 !important;
+  transform:translateY(-3px) scale(1.035) !important;
+  font-weight:950 !important;
+}
+#teeCards .tee-card.selected::after{
+  content:"✓" !important;
+  position:absolute !important;
+  top:-12px !important;
+  right:-10px !important;
+  width:27px !important;
+  height:27px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  border:2px solid #fff !important;
+  border-radius:50% !important;
+  background:#103d35 !important;
+  color:#fff !important;
+  font-size:18px !important;
+  font-weight:950 !important;
+  line-height:1 !important;
+  box-shadow:0 2px 7px #0007 !important;
+}
