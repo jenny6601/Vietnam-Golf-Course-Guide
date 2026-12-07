@@ -10,14 +10,14 @@
   "description": "河內三座高爾夫球場 54 洞攻略與離線記分工具",
   "icons": [
     {
-      "src": "./icons/golf-guide-192.svg",
-      "sizes": "192x192",
+      "src": "./icons/golf-guide-1024.svg",
+      "sizes": "1024x1024",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "./icons/golf-guide-512.svg",
-      "sizes": "512x512",
+      "src": "./icons/golf-guide-1024.svg",
+      "sizes": "1024x1024",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
