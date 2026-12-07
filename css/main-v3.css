@@ -405,3 +405,43 @@ body.home-screen header h1{width:100%;text-align:center;font-size:32px;font-weig
  #holeView .strategy-detail-block p{font-size:18px;line-height:1.85}
  #holeView .strategy-detail-block.attack-block h4{font-size:18px}
 }
+
+
+/* V70: unmistakable selected tee state */
+#holeView .tee-card{
+  position:relative;
+  transition:box-shadow .15s ease,transform .15s ease,border-color .15s ease;
+}
+#holeView .tee-card.selected{
+  z-index:2;
+  border:4px solid #103d35 !important;
+  outline:3px solid #f4c542;
+  outline-offset:2px;
+  box-shadow:0 0 0 5px #ffffff,0 0 0 8px #d5a51e,0 5px 12px #103d3555 !important;
+  transform:translateY(-2px) scale(1.025);
+  font-weight:950;
+}
+#holeView .tee-card.selected::after{
+  content:"✓";
+  position:absolute;
+  top:-10px;
+  right:-8px;
+  width:23px;
+  height:23px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:2px solid #fff;
+  border-radius:50%;
+  background:#103d35;
+  color:#fff;
+  font-size:15px;
+  font-weight:950;
+  line-height:1;
+  box-shadow:0 2px 6px #0005;
+}
+@media(max-width:600px){
+  #holeView .tee-card.selected{
+    transform:translateY(-1px) scale(1.015);
+  }
+}
