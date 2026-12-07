@@ -1,8 +1,8 @@
-const CACHE='vietnam-golf-guide-v69.7';
+const CACHE='vietnam-golf-guide-v69.8';
 const CORE=[
   './','./index.html','./manifest.json','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
-  './icons/golf-guide-192.svg','./icons/golf-guide-512.svg',
+  './icons/golf-guide-1024.svg',
   './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp'
 ];
 self.addEventListener('install',event=>{
