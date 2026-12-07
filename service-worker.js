@@ -1,4 +1,4 @@
-const CACHE='vietnam-golf-guide-v69.8';
+const CACHE='vietnam-golf-guide-v69.9';
 const CORE=[
   './','./index.html','./manifest.json','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
@@ -29,6 +29,13 @@ self.addEventListener('fetch',event=>{
     return;
   }
   const isNavigation=event.request.mode==='navigate';
+  if(isNavigation && /\/preview-v3\.html$/.test(url.pathname)){
+    event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{
+      if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
+      return response;
+    }).catch(()=>caches.match(event.request).then(cached=>cached||Response.error())));
+    return;
+  }
   if(isNavigation){
     event.respondWith(caches.match(event.request).then(cached=>cached||caches.match('./index.html')).then(cached=>{
       const network=fetch(event.request).then(response=>{
