@@ -32,7 +32,7 @@ function showHome(){document.body.classList.add('home-screen');$('appCourseTitle
 function showHole(){document.body.classList.remove('home-screen');$('appCourseTitle').textContent='⛳ '+courses[courseIndex].name;$('homeView').classList.add('hidden');$('holeView').classList.remove('hidden');window.scrollTo({top:0,behavior:'instant'})}
 async function openHole(index){if(!$('holeView').classList.contains('hidden')){history.replaceState({hggView:'hole'},'',location.href)}else{history.pushState({hggView:'hole'},'',location.href)}holeIndex=Math.max(0,Math.min(17,index));renderHole();showHole();preloadNextHoleImage();await saveRound()}
 function teeClass(name){const n=String(name).toLowerCase();return n.includes('gold')?'tee-gold':n.includes('blue')?'tee-blue':n.includes('white')?'tee-white':'tee-red'}
-function renderTeeCards(){const c=courses[courseIndex],h=hole();$('teeCards').innerHTML=(c.teeNames||['Gold','Blue','White','Red']).map((name,i)=>{const yd=h.yardages?.[i];return '<button type="button" class="tee-card '+teeClass(name)+' '+(selectedTee===name?'selected':'')+'" data-tee="'+name+'" aria-label="'+name+' Tee '+(yd??'未確認')+' yards"><b>'+(yd??'—')+'</b></button>'}).join('');document.querySelectorAll('.tee-card').forEach(b=>b.onclick=async()=>{selectedTee=b.dataset.tee;renderHole();await saveRound()})}
+function renderTeeCards(){const c=courses[courseIndex],h=hole();$('teeCards').innerHTML=(c.teeNames||['Gold','Blue','White','Red']).map((name,i)=>{const yd=h.yardages?.[i],active=selectedTee===name;const style=active?'position:relative;z-index:5;border:5px solid #103d35!important;outline:4px solid #f2c230;outline-offset:2px;box-shadow:0 0 0 4px #fff,0 0 0 8px #d2a51b,0 7px 16px #102f2870;transform:translateY(-3px) scale(1.035);font-weight:950;':'opacity:.88;';return '<button type="button" class="tee-card '+teeClass(name)+' '+(active?'selected':'')+'" data-tee="'+name+'" aria-label="'+name+' Tee '+(yd??'未確認')+' yards" style="'+style+'"><b>'+(yd??'—')+'</b>'+(active?'<span aria-hidden="true" style="position:absolute;right:-10px;top:-12px;width:28px;height:28px;border:2px solid #fff;border-radius:50%;background:#103d35;color:#fff;font-size:19px;font-weight:900;line-height:24px;text-align:center;box-shadow:0 2px 7px #0007">✓</span>':'')+'</button>'}).join('');$('teeCards').querySelectorAll('.tee-card').forEach(b=>b.onclick=async()=>{selectedTee=b.dataset.tee;renderHole();await saveRound()})}
 function renderHole(){const h=hole(),c=courses[courseIndex];$('holeTitle').textContent='Hole '+String(h.number).padStart(2,'0');$('prevHoleNum').textContent=String(h.number===1?18:h.number-1).padStart(2,'0');$('nextHoleNum').textContent=String(h.number===18?1:h.number+1).padStart(2,'0');$('prevHole').disabled=holeIndex===0;$('nextHole').disabled=holeIndex===17;$('holePar').textContent='Par '+(h.par??'—');renderTeeCards();const esc=s=>String(s||'').replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));if((c.id==='legend-hill'&&(h.briefGuide||h.quickRead))||(c.id==='van-tri'&&h.briefGuide)||(c.id==='kings-island'&&h.briefGuide)){const v=(c.id==='van-tri'||c.id==='kings-island')?h.briefGuide:(h.briefGuide||h.quickRead);$('description').classList.add('hidden');$('tipHeading').classList.add('hidden');$('tip').classList.add('hidden');$('quickGuide').innerHTML=[['發球策略',v.drive],[h.par===3?'選桿／攻果嶺':'第二桿策略',v.approach],['教練重點提示',v.reminder]].map(([t,x])=>'<div class="quick-line"><b>'+t+'</b><span>'+esc(x)+'</span></div>').join('');$('quickGuide').classList.remove('hidden');$('detailToggle').classList.remove('hidden');$('detailToggle').setAttribute('aria-expanded','false');$('detailToggle').textContent='📖 開啟詳細攻略';$('detailGuide').classList.add('hidden');const section=(title,body,extra='')=>'<section class="strategy-detail-block '+extra+'"><h4>'+title+'</h4><p>'+esc(body||'依現場狀況選擇安全路線。')+'</p></section>';const attack=(title,body)=>'<section class="strategy-detail-block attack-block"><h4>'+title+'</h4><p>'+esc(body||'以果嶺中央為優先目標。')+'</p></section>';if(c.id==='van-tri'||c.id==='kings-island'){const g=h.detailedGuide||{};$('detailGuide').innerHTML=section('一、發球／選桿策略',g.drive||h.description)+section(h.par===3?'二、未上果嶺時的處理':'二、第二桿策略',g.second)+section('三、攻果嶺策略',g.green)+section('四、教練重點提醒',g.coach,'coach-block');}else{const drive=h.quickRead.drive;const second=h.par===3?(h.quickRead.approach||h.commonStrategy):(h.secondStrategy||h.commonStrategy||h.quickRead.approach);const legends=h.legendsStrategy;const masters=h.mastersStrategy;const tip=h.coachTip||h.quickRead.reminder;$('detailGuide').innerHTML=section('一、發球策略',drive)+section(h.par===3?'二、選桿與攻果嶺策略':'二、第二桿策略',second)+ '<section class="strategy-detail-block"><h4>三、攻果嶺策略</h4>'+attack('Legends 果嶺（'+(h.legendsSide||'左右位置待核對')+'）',legends)+attack('Masters 果嶺（'+(h.mastersSide||'左右位置待核對')+'）',masters)+'</section>'+section('四、教練重點提示',tip,'coach-block');}}else{$('description').classList.remove('hidden');$('tipHeading').classList.remove('hidden');$('tip').classList.remove('hidden');$('quickGuide').classList.add('hidden');$('detailToggle').classList.add('hidden');$('detailGuide').classList.add('hidden');if(c.id==='legend-hill'&&h.commonStrategy){$('description').innerHTML=[['共同球道攻略',h.commonStrategy],['Legends 果嶺',h.legendsStrategy],['Masters 果嶺',h.mastersStrategy]].map(([title,body])=>'<span class="strategy-part"><strong>'+title+'</strong><br>'+esc(body)+'</span>').join('');}else{$('description').textContent=h.description||'逐洞攻略待補。';}}$('tip').textContent=h.coachTip||h.tip||'依當日旗位、現場碼數與個人擊球距離調整。';
 const teeTarget=h.landing200?.teeTargets?.[selectedTee];
 $('mapArea').innerHTML = h.image
@@ -61,6 +61,9 @@ function renderScorecard(half='all'){
  $('scorecard').innerHTML='<h4>'+title+'</h4><table class="score-table"><thead><tr><th>洞</th><th>Par</th><th>桿數</th><th>推桿</th></tr></thead><tbody>'+holes.map(h=>{const x=roundScores[h.number]||{};return '<tr><td>'+h.number+'</td><td>'+(h.par??'—')+'</td><td>'+(x.strokes||'—')+'</td><td>'+(x.putts===''||x.putts==null?'—':x.putts)+'</td></tr>'}).join('')+'</tbody></table><p class="muted">球局資料儲存於此裝置的 IndexedDB。</p>';
 }
 async function init(){
+  const loader=$('startupLoader');
+  const loaderText=loader?.querySelector('.loader-title');
+  const loaderSub=loader?.querySelector('.loader-subtitle');
   try {
     courses = await Promise.all(COURSE_FILES.map(async f => {
       const response = await fetch(f, {cache:'no-store'});
@@ -70,7 +73,6 @@ async function init(){
     renderTabs();
     renderCourse();
     showHome();
-    preloadCourseImages(courses[courseIndex]);
     try {
       db = await openDB();
       await loadRound();
@@ -79,12 +81,16 @@ async function init(){
       roundId = 'temporary-' + Date.now();
       roundScores = {};
       selectedTee = (courses[courseIndex].teeNames || []).includes('White') ? 'White' : (courses[courseIndex].teeNames || ['Gold'])[0];
-      
     }
+    preloadCourseImages(courses[courseIndex]);
+    requestAnimationFrame(()=>loader?.classList.add('is-done'));
+    setTimeout(()=>loader?.remove(),380);
   } catch (e) {
-    $('appCourseTitle').textContent = '球場資料載入失敗';
-    console.error(e);
-    console.error(e);
+    if(loaderText)loaderText.textContent='球道資料載入失敗';
+    if(loaderSub)loaderSub.textContent='請確認網路連線後重新整理頁面。';
+    console.error('球場資料初始化失敗：',e);
+    const track=loader?.querySelector('.loader-track');
+    if(track)track.style.display='none';
   }
 }
 history.replaceState({hggView:'home'},'',location.href);
