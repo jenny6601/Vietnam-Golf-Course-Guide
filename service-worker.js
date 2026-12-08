@@ -1,9 +1,9 @@
-const CACHE='vietnam-golf-guide-v73';
+const CACHE='vietnam-golf-guide-v74';
 const CORE=[
   './','./index.html','./manifest.json','./hanoi-icon.svg?v=5','./hanoi-192.jpg','./hanoi-512.svg','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
   './icons/golf-guide-192.svg?v=4','./icons/golf-guide-512.svg?v=4',
-  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp'
+  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp','./images/kings-island/hole-03.webp'
 ];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
