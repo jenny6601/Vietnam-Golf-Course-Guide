@@ -405,3 +405,18 @@ body.home-screen header h1{width:100%;text-align:center;font-size:32px;font-weig
  #holeView .strategy-detail-block p{font-size:18px;line-height:1.85}
  #holeView .strategy-detail-block.attack-block h4{font-size:18px}
 }
+
+
+/* V77: startup loading screen with animated golf swing */
+.startup-loader{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px;background:linear-gradient(160deg,#103d35 0%,#0b2c26 100%);color:#fff;text-align:center;transition:opacity .28s ease,visibility .28s ease}
+.startup-loader.is-done{opacity:0;visibility:hidden;pointer-events:none}
+.loader-golfer{width:190px;height:160px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.golfer-svg{width:180px;height:150px;overflow:visible}
+.golfer-swing{transform-origin:108px 65px;animation:golf-swing .95s ease-in-out infinite alternate}
+@keyframes golf-swing{0%{transform:rotate(-38deg)}100%{transform:rotate(48deg)}}
+.loader-title{font-size:23px;font-weight:850;letter-spacing:1px}
+.loader-subtitle{margin-top:10px;font-size:14px;color:#d6e6df;line-height:1.6}
+.loader-track{width:min(260px,76vw);height:5px;margin-top:25px;border-radius:9px;background:#ffffff35;overflow:hidden}
+.loader-track span{display:block;width:38%;height:100%;border-radius:9px;background:#d7b66a;animation:loader-progress 1.35s ease-in-out infinite}
+@keyframes loader-progress{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+@media(prefers-reduced-motion:reduce){.golfer-swing,.loader-track span{animation:none}.loader-track span{width:100%}}
