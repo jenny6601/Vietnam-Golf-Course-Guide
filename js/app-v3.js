@@ -61,6 +61,9 @@ function renderScorecard(half='all'){
  $('scorecard').innerHTML='<h4>'+title+'</h4><table class="score-table"><thead><tr><th>洞</th><th>Par</th><th>桿數</th><th>推桿</th></tr></thead><tbody>'+holes.map(h=>{const x=roundScores[h.number]||{};return '<tr><td>'+h.number+'</td><td>'+(h.par??'—')+'</td><td>'+(x.strokes||'—')+'</td><td>'+(x.putts===''||x.putts==null?'—':x.putts)+'</td></tr>'}).join('')+'</tbody></table><p class="muted">球局資料儲存於此裝置的 IndexedDB。</p>';
 }
 async function init(){
+  const loader=$('startupLoader');
+  const loaderText=loader?.querySelector('.loader-title');
+  const loaderSub=loader?.querySelector('.loader-subtitle');
   try {
     courses = await Promise.all(COURSE_FILES.map(async f => {
       const response = await fetch(f, {cache:'no-store'});
@@ -70,7 +73,6 @@ async function init(){
     renderTabs();
     renderCourse();
     showHome();
-    preloadCourseImages(courses[courseIndex]);
     try {
       db = await openDB();
       await loadRound();
@@ -79,12 +81,16 @@ async function init(){
       roundId = 'temporary-' + Date.now();
       roundScores = {};
       selectedTee = (courses[courseIndex].teeNames || []).includes('White') ? 'White' : (courses[courseIndex].teeNames || ['Gold'])[0];
-      
     }
+    preloadCourseImages(courses[courseIndex]);
+    requestAnimationFrame(()=>loader?.classList.add('is-done'));
+    setTimeout(()=>loader?.remove(),380);
   } catch (e) {
-    $('appCourseTitle').textContent = '球場資料載入失敗';
-    console.error(e);
-    console.error(e);
+    if(loaderText)loaderText.textContent='球道資料載入失敗';
+    if(loaderSub)loaderSub.textContent='請確認網路連線後重新整理頁面。';
+    console.error('球場資料初始化失敗：',e);
+    const track=loader?.querySelector('.loader-track');
+    if(track)track.style.display='none';
   }
 }
 history.replaceState({hggView:'home'},'',location.href);
