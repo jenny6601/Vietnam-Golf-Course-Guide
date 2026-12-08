@@ -1,9 +1,9 @@
-const CACHE='vietnam-golf-guide-v75';
+const CACHE='vietnam-golf-guide-v76';
 const CORE=[
   './','./index.html','./manifest.json','./hanoi-icon.svg?v=5','./hanoi-192.jpg','./hanoi-512.svg','./css/main-v3.css','./js/app-v3.js',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
   './icons/golf-guide-192.svg?v=4','./icons/golf-guide-512.svg?v=4',
-  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp','./images/kings-island/hole-03.webp'
+  './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp','./images/kings-island/hole-03.webp?v=20261208-2'
 ];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
@@ -20,12 +20,15 @@ self.addEventListener('fetch',event=>{
   const isHoleMap=/\/images\/(legend-hill|van-tri|kings-island)\/hole-\d+\.webp$/.test(url.pathname);
   if(isHoleMap){
     event.respondWith(caches.open(CACHE).then(async cache=>{
-      const cached=await cache.match(event.request);
-      if(cached)return cached;
-      const response=await fetch(event.request);
-      if(response.ok)await cache.put(event.request,response.clone());
-      return response;
-    }).catch(()=>caches.match(event.request).then(cached=>cached||Response.error())));
+      try{
+        const response=await fetch(event.request,{cache:'no-store'});
+        if(response.ok){await cache.put(event.request,response.clone());return response;}
+        throw new Error('image network response not ok');
+      }catch(error){
+        const cached=await cache.match(event.request);
+        return cached||Response.error();
+      }
+    }));
     return;
   }
   const isNavigation=event.request.mode==='navigate';
