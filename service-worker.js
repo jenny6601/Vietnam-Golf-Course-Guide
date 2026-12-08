@@ -1,6 +1,6 @@
-const CACHE='vietnam-golf-guide-v77';
+const CACHE='vietnam-golf-guide-v78';
 const CORE=[
-  './','./index.html','./manifest.json','./hanoi-icon.svg?v=5','./hanoi-192.jpg','./hanoi-512.svg','./css/main-v3.css?v=65','./js/app-v3.js?v=74',
+  './','./index.html','./manifest.json','./hanoi-icon.svg?v=5','./hanoi-192.jpg','./hanoi-512.svg','./css/main-v3.css?v=66','./js/app-v3.js?v=74',
   './data/legend-hill.json','./data/van-tri.json','./data/kings-island.json',
   './icons/golf-guide-192.svg?v=4','./icons/golf-guide-512.svg?v=4',
   './images/course-covers/legend-hill.webp','./images/course-covers/van-tri.webp','./images/course-covers/kings-island.webp','./images/kings-island/hole-03.webp?v=20261208-2'
